@@ -43,7 +43,7 @@ Credits:
 
 Image: 3hD Festival, Creamcake, Berlin, 2022. Photos: Visvaldas Morkevičius
 
-Page: https://gediminaszygus.com/#works/crypto
+Page: https://gediminaszygus.com/works/crypto/
 
 ### Tunnel
 
@@ -69,11 +69,11 @@ Credits:
 
 Image: Installation views, Taipei Fine Arts Museum. Photos: Yen Chun Lin
 
-- [The residency, MONOM](https://gediminaszygus.com/#res/monom)
-- [The residency, ULYSSES at Rupert](https://gediminaszygus.com/#res/ulysses)
-- [The residency, La Becque](https://gediminaszygus.com/#res/labecque)
+- [The residency, MONOM](https://gediminaszygus.com/res/monom/)
+- [The residency, ULYSSES at Rupert](https://gediminaszygus.com/res/ulysses/)
+- [The residency, La Becque](https://gediminaszygus.com/res/labecque/)
 
-Page: https://gediminaszygus.com/#works/tunnel
+Page: https://gediminaszygus.com/works/tunnel/
 
 ### Gnarled Roots of a Creation Theory
 
@@ -97,9 +97,9 @@ Credits:
 
 Image: Photos: Laima Stasiulionytė (Rupert, 2022); Pierre Zylstra and Stephan C. Kaffa (Rewire, 2022); Visvaldas Morkevičius (3hD, 2022); still from documentation (Palais de Tokyo, 2022); Frankie Casillo and Helge Mundt (Berlin Atonal, 2021)
 
-- [The record, Gnarled Roots](https://gediminaszygus.com/#records/gnarledrec)
+- [The record, Gnarled Roots](https://gediminaszygus.com/records/gnarledrec/)
 
-Page: https://gediminaszygus.com/#works/gnarled
+Page: https://gediminaszygus.com/works/gnarled/
 
 ### Hydrangea
 
@@ -129,9 +129,9 @@ Credits:
 
 Image: Photos: Keelan O’Hehir (Liquid Architecture, Fitzroy Gardens Conservatory, Melbourne, 2018); Juan Arturo García (Botanische Tuin Zuidas, Amsterdam, 2019)
 
-- [The record, Hydrangea](https://gediminaszygus.com/#records/hydrangearec)
+- [The record, Hydrangea](https://gediminaszygus.com/records/hydrangearec/)
 
-Page: https://gediminaszygus.com/#works/hydrangea
+Page: https://gediminaszygus.com/works/hydrangea/
 
 ### Shell Sea Spiral Scry
 
@@ -153,7 +153,7 @@ Credits:
 
 Image: Photos: Ink Agop
 
-Page: https://gediminaszygus.com/#works/seashell
+Page: https://gediminaszygus.com/works/seashell/
 
 ### La Manutention at Palais de Tokyo
 
@@ -182,7 +182,7 @@ Image: Crypto, 21 May 2022. Still from documentation
 
 - [Palais de Tokyo](https://palaisdetokyo.com/en/personne/gediminas-zygus/)
 
-Page: https://gediminaszygus.com/#works/manutention
+Page: https://gediminaszygus.com/works/manutention/
 
 ### airgap
 
@@ -196,7 +196,7 @@ All of it comes from an instrument I have been building. Around the instrument i
 
 Image: Screenshots of the instrument, 2026
 
-Page: https://gediminaszygus.com/#works/airgap
+Page: https://gediminaszygus.com/works/airgap/
 
 ### The Double
 
@@ -216,7 +216,7 @@ Image: Photos: Gedvilė Tamošiūnaitė, Bärenzwinger, Berlin, 2021
 - [Easterndaze](https://berlin.easterndaze.net/the-double)
 - [Palais de Tokyo](https://palaisdetokyo.com/en/evenement/the-double-holly-childs-et-gediminas-zygus/)
 
-Page: https://gediminaszygus.com/#works/double
+Page: https://gediminaszygus.com/works/double/
 
 ### Hold the Blue Wind with Open Palms
 
@@ -235,7 +235,7 @@ In this shelter, without time, the wind, and dreams can escape from becoming fic
 
 Image: Image via Sapieha Palace
 
-Page: https://gediminaszygus.com/#works/holdblue
+Page: https://gediminaszygus.com/works/holdblue/
 
 ## Records
 
@@ -258,7 +258,7 @@ Image: Cover: Yen Chun Lin
 
 - [Listen on Bandcamp](https://jgbiberkopf.bandcamp.com/album/the-seed-the-sinkhole-the-flower-and-the-flare)
 
-Page: https://gediminaszygus.com/#records/seed
+Page: https://gediminaszygus.com/records/seed/
 
 ### Gnarled Roots
 
@@ -284,9 +284,9 @@ Audio excerpt: Forking, excerpt
 Image: Covers: Metahaven
 
 - [Listen on Bandcamp](https://hollychilds-gediminaszygus.bandcamp.com/album/gnarled-roots)
-- [The performance, Gnarled Roots of a Creation Theory](https://gediminaszygus.com/#works/gnarled)
+- [The performance, Gnarled Roots of a Creation Theory](https://gediminaszygus.com/works/gnarled/)
 
-Page: https://gediminaszygus.com/#records/gnarledrec
+Page: https://gediminaszygus.com/records/gnarledrec/
 
 ### Hydrangea
 
@@ -309,9 +309,9 @@ Image: Cover: Metahaven
 Image: Vinyl edition, Subtext Recordings. Sleeve design: Metahaven
 
 - [Listen on Bandcamp](https://hollychilds-gediminaszygus.bandcamp.com/album/hydrangea)
-- [The performance series, Hydrangea](https://gediminaszygus.com/#works/hydrangea)
+- [The performance series, Hydrangea](https://gediminaszygus.com/works/hydrangea/)
 
-Page: https://gediminaszygus.com/#records/hydrangearec
+Page: https://gediminaszygus.com/records/hydrangearec/
 
 ### Fountain of Meaning
 
@@ -336,7 +336,7 @@ Image: Cover: Niels Wehrspann
 
 - [Listen on Bandcamp](https://jgbiberkopf.bandcamp.com/album/fountain-of-meaning)
 
-Page: https://gediminaszygus.com/#records/fountain
+Page: https://gediminaszygus.com/records/fountain/
 
 ### Ecologies II: Ecosystems of Excess
 
@@ -376,7 +376,7 @@ Image: The record with the book Ecosystems of Excess, designed by Maximage, with
 
 - [Listen on Bandcamp](https://jgbiberkopf.bandcamp.com/album/ecologies-ii-ecosystems-of-excess)
 
-Page: https://gediminaszygus.com/#records/eco2
+Page: https://gediminaszygus.com/records/eco2/
 
 ### Ecologies
 
@@ -413,7 +413,7 @@ Image: Vinyl edition, Knives. Image: Dinamo
 
 - [Listen on Bandcamp](https://jgbiberkopf.bandcamp.com/album/ecologies)
 
-Page: https://gediminaszygus.com/#records/eco1
+Page: https://gediminaszygus.com/records/eco1/
 
 ### Clouded in Veins
 
@@ -432,16 +432,16 @@ Image: Cover, with marbling by Kerstin Brätsch. Monkeytown Recordings
 Image: Back of the vinyl sleeve, Monkeytown Recordings
 
 - [Monkeytown Recordings](https://monkeytownrecords.com/release/clouded-in-veins/)
-- [The performance, Clouded in Veins](https://gediminaszygus.com/#collab/clouded)
+- [The performance, Clouded in Veins](https://gediminaszygus.com/collab/clouded/)
 
-Page: https://gediminaszygus.com/#records/cloudedrec
+Page: https://gediminaszygus.com/records/cloudedrec/
 
 ## Collaborations
 
 ### Cliffhanger
 
 A universe by Angela Goh & Holly Childs
-Dance, 2024
+Performance, 2024
 
 Arts House, North Melbourne Town Hall, Naarm/Melbourne, 13 to 17 November 2024. World premiere, 50 minutes.
 
@@ -458,7 +458,7 @@ Image: Photo: Gregory Lorenzutti
 
 - [Arts House](https://www.artshouse.com.au/events/cliffhanger/)
 
-Page: https://gediminaszygus.com/#collab/cliff
+Page: https://gediminaszygus.com/collab/cliff/
 
 ### Edge Out
 
@@ -481,7 +481,7 @@ Image: Installation views, Berlinische Galerie. Photos: Roman März
 
 - [Berlinische Galerie](https://berlinischegalerie.de/en/exhibitions/current/mariechen-danz/)
 
-Page: https://gediminaszygus.com/#collab/edge
+Page: https://gediminaszygus.com/collab/edge/
 
 ### Sunrise
 
@@ -498,7 +498,7 @@ Image: Photos: Mykolas Valantinas. Last image: still from Yearning 2, directed b
 
 - [Watch Yearning 2 on YouTube](https://youtu.be/Ok_Hkl9BC3U)
 
-Page: https://gediminaszygus.com/#collab/sunrise
+Page: https://gediminaszygus.com/collab/sunrise/
 
 ### Here, a nut falls twice
 
@@ -530,7 +530,7 @@ Image: ICA, London, 2022. Courtesy of Yen Chun Lin
 
 - [ICA](https://ica.art/exhibitions/here-a-nut-falls-twice)
 
-Page: https://gediminaszygus.com/#collab/nut
+Page: https://gediminaszygus.com/collab/nut/
 
 ### Clouded in Veins
 
@@ -554,9 +554,9 @@ Credits:
 
 Image: Venice, 2017
 
-- [The record, Clouded in Veins](https://gediminaszygus.com/#records/cloudedrec)
+- [The record, Clouded in Veins](https://gediminaszygus.com/records/cloudedrec/)
 
-Page: https://gediminaszygus.com/#collab/clouded
+Page: https://gediminaszygus.com/collab/clouded/
 
 ### Fascia / On Selfhood
 
@@ -584,7 +584,7 @@ Image: Transmediale, Berlin, 2019. Photos: Laura Fiorio
 - [frieze](https://www.frieze.com/article/new-wave-anti-authority-performing-artists)
 - [Excerpt on YouTube](https://youtu.be/GrTLlthun2U)
 
-Page: https://gediminaszygus.com/#collab/fascia
+Page: https://gediminaszygus.com/collab/fascia/
 
 ### Knot in Arrow: Ideographic Insulation
 
@@ -595,7 +595,7 @@ Performed at Haus der Kunst, Munich, 9 June 2018, in the symposium Dis/Embodied 
 
 Image: Mariechen Danz’s rooms in Blind Faith, Haus der Kunst, Munich, 2018. Photo via the Poison Berlin blog
 
-Page: https://gediminaszygus.com/#collab/knot
+Page: https://gediminaszygus.com/collab/knot/
 
 ### Nervous System 2020
 
@@ -616,7 +616,7 @@ Credits:
 
 Image: Photos: Isabel O’Toole, Frankie Casillo, Helge Mundt
 
-Page: https://gediminaszygus.com/#collab/ns
+Page: https://gediminaszygus.com/collab/ns/
 
 ### Womb Tomb
 
@@ -631,7 +631,7 @@ Image: Womb Tomb in Ore Oral Orientation, 57th Venice Biennale, 2017. Image via 
 
 Image: Stills from the video Knot in Arrow: Ore Oral Orientation, 2017. Images via Ammodo
 
-Page: https://gediminaszygus.com/#collab/womb
+Page: https://gediminaszygus.com/collab/womb/
 
 ### Tongue PhD
 
@@ -655,7 +655,7 @@ Credits:
 
 Image: Courtesy of Ieva Misevičiūtė
 
-Page: https://gediminaszygus.com/#collab/tongue
+Page: https://gediminaszygus.com/collab/tongue/
 
 ## Commissions and soundtracks
 
@@ -664,7 +664,7 @@ Also sound design for EA Games and the NBA.
 ### The Joystick and The Reins
 
 By Eve Stainton
-Dance, 2026
+Performance, 2026
 
 IPAF at Dansehallerne, Copenhagen, 19 March 2026.
 
@@ -685,7 +685,7 @@ Image: Eve Stainton, Bold Tendencies, London. Photo: Anne Tetzlaff
 
 - [Warehouse9](https://warehouse9.dk/event/the-joystick-and-the-reins/2026-03-19)
 
-Page: https://gediminaszygus.com/#comm/joystick
+Page: https://gediminaszygus.com/comm/joystick/
 
 ### Not your Phone
 
@@ -702,7 +702,7 @@ Credits:
 
 Image: Film still, courtesy Kani Marouf
 
-Page: https://gediminaszygus.com/#comm/phone
+Page: https://gediminaszygus.com/comm/phone/
 
 ### Dances for the Future
 
@@ -722,7 +722,7 @@ Image: Photos: Marian Furnica
 
 - [Wiener Staatsoper](https://www.wiener-staatsoper.at/en/magazin/detail/dances-for-the-future/)
 
-Page: https://gediminaszygus.com/#comm/dances
+Page: https://gediminaszygus.com/comm/dances/
 
 ### Coders
 
@@ -741,7 +741,7 @@ Image: Still from the video. Courtesy Anastasia Sosunova
 
 - [Anastasia Sosunova](https://anastasiasosunova.com/coders)
 
-Page: https://gediminaszygus.com/#comm/coders
+Page: https://gediminaszygus.com/comm/coders/
 
 ### Chaos Theory
 
@@ -763,7 +763,7 @@ Image: Stills courtesy Metahaven, via their Vimeo page, Guggenheim Bilbao and Ku
 
 - [Google Arts & Culture](https://artsandculture.google.com/asset/chaos-theory-metahaven/JQEevdz655zsvQ)
 
-Page: https://gediminaszygus.com/#comm/chaos
+Page: https://gediminaszygus.com/comm/chaos/
 
 ### Le Château des Dames
 
@@ -780,7 +780,7 @@ Credits:
 
 Image: Photo: Juergen Teller, courtesy of CHANEL
 
-Page: https://gediminaszygus.com/#comm/chanel
+Page: https://gediminaszygus.com/comm/chanel/
 
 ### Eurasia
 
@@ -799,7 +799,7 @@ Image: Still from Eurasia (Questions on Happiness), 2018. Courtesy Metahaven
 
 - [Garage](https://garagemca.org/en/event/film-premiere-eurasia-questions-on-happiness)
 
-Page: https://gediminaszygus.com/#comm/eurasia
+Page: https://gediminaszygus.com/comm/eurasia/
 
 ### Hailweed
 
@@ -819,7 +819,7 @@ Image: Installation views, Auto Italia, London, 2016. Photos: Theo Cook
 
 - [Auto Italia](https://autoitaliasoutheast.org/projects/hailweed/)
 
-Page: https://gediminaszygus.com/#comm/hailweed
+Page: https://gediminaszygus.com/comm/hailweed/
 
 ## Video
 
@@ -849,7 +849,7 @@ Image: Stills from the video, via FACT, 21 April 2022
 - [Read on FACT](https://www.factmag.com/2022/04/21/holly-childs-gediminas-zygus-throw/)
 - [Watch on YouTube](https://youtu.be/dyoaCSsV7sg)
 
-Page: https://gediminaszygus.com/#video/throw
+Page: https://gediminaszygus.com/video/throw/
 
 ### Hand Axe
 
@@ -869,7 +869,7 @@ Image: Images: Mark Prendergast
 - [Read on FACT](https://www.factmag.com/2021/11/17/holly-childs-gediminas-zygus-mark-prendergast-hand-axe/)
 - [Watch on YouTube](https://youtu.be/0crcnj9PkJA)
 
-Page: https://gediminaszygus.com/#video/handaxe
+Page: https://gediminaszygus.com/video/handaxe/
 
 ### Freefall
 
@@ -884,7 +884,7 @@ Image: Still from the video
 
 - [Watch on YouTube](https://youtu.be/fsA_oke8TTA)
 
-Page: https://gediminaszygus.com/#video/freefall
+Page: https://gediminaszygus.com/video/freefall/
 
 ### Formless
 
@@ -901,7 +901,7 @@ Image: Still from the video
 - [Read on FACT](https://www.factmag.com/2020/11/21/holly-childs-gediminas-zygus-metahaven-formless/)
 - [Watch on YouTube](https://youtu.be/tmDKzrJtCeQ)
 
-Page: https://gediminaszygus.com/#video/formless
+Page: https://gediminaszygus.com/video/formless/
 
 ### A Circle, A Spiral
 
@@ -914,7 +914,7 @@ Image: Still from the video
 
 - [Watch on YouTube](https://youtu.be/jCRLnyVaKEc)
 
-Page: https://gediminaszygus.com/#video/circle
+Page: https://gediminaszygus.com/video/circle/
 
 ### Hydrangea’s Just the Password Though, Right?
 
@@ -928,7 +928,7 @@ Image: Still from the video
 - [Read on FACT](https://www.factmag.com/2020/10/21/holly-childs-gediminas-zygus-hydrangea/)
 - [Watch on YouTube](https://youtu.be/7v11RxI8xWc)
 
-Page: https://gediminaszygus.com/#video/password
+Page: https://gediminaszygus.com/video/password/
 
 ### Visions
 
@@ -946,7 +946,7 @@ Credits:
 
 Image: Still from a draft, 2018
 
-Page: https://gediminaszygus.com/#video/visions
+Page: https://gediminaszygus.com/video/visions/
 
 ## Residencies
 
@@ -973,7 +973,7 @@ Image: Photo: Aurélien Haslebacher, La Becque, 2026
 
 Image: In the studio at La Becque. Photos: Aurélien Haslebacher
 
-Page: https://gediminaszygus.com/#res/labecque
+Page: https://gediminaszygus.com/res/labecque/
 
 ### ULYSSES at Rupert
 
@@ -989,7 +989,7 @@ Image: Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej 
 - [Rupert, Articulations 9](https://rupert.lt/documentation-of-articulations-pt-9-nazanin-noori-gediminas-zygus-yen-chun-lin/)
 - [ULYSSES at Rupert](https://rupert.lt/ulysses/)
 
-Page: https://gediminaszygus.com/#res/ulysses
+Page: https://gediminaszygus.com/res/ulysses/
 
 ### MONOM
 
@@ -1002,7 +1002,7 @@ Forty hours in MONOM’s studio with the sound engineer Shehryar Ahmad, making t
 
 Image: Photo: Yen Chun Lin
 
-Page: https://gediminaszygus.com/#res/monom
+Page: https://gediminaszygus.com/res/monom/
 
 ### 0xSalon at Trust
 
@@ -1013,13 +1013,13 @@ The residency looked at design as a lens on how it shapes reality, cognition and
 
 Image: Image via 0xSalon
 
-Page: https://gediminaszygus.com/#res/oxsalon
+Page: https://gediminaszygus.com/res/oxsalon/
 
 ## Curating and other work
 
 ### Newman Festival
 
-Lead curator and co-producer
+Curator
 Music and art, 2015
 
 Druskininkai Summer Amphitheatre and around the town, Lithuania, 3 to 6 July 2015.
@@ -1036,7 +1036,7 @@ Image: Photos: Saulė Bluewhite, some uncredited. From aqnb’s review, 24 July 
 - [Read in Flash Art](https://flash---art.com/2015/07/memory-of-a-free-festival-newman-lithuania/)
 - [Review in aqnb (archived)](https://webarchives.rhizome.org/Q16289/https://www.aqnb.com/2015/07/24/a-look-back-at-lithuanias-first-newman-festival/)
 
-Page: https://gediminaszygus.com/#cur/newman
+Page: https://gediminaszygus.com/cur/newman/
 
 ### Faith
 
@@ -1051,7 +1051,7 @@ Image: Onyte and Rat Section. Photos: Mykolas Valantinas
 
 Image: Poster for Faith
 
-Page: https://gediminaszygus.com/#cur/faith
+Page: https://gediminaszygus.com/cur/faith/
 
 ### Unthinkable Nomos
 
@@ -1074,7 +1074,7 @@ Credits:
 
 Image: Photos: Monika Janulevičiūtė
 
-Page: https://gediminaszygus.com/#cur/nomos
+Page: https://gediminaszygus.com/cur/nomos/
 
 ### Multiverse Music / Subtext Recordings
 
@@ -1087,7 +1087,7 @@ I did A&R and assistant work for the label.
 - [Multiverse Music](https://multiverse-music.com/)
 - [Subtext Recordings](https://www.subtextrecordings.net/)
 
-Page: https://gediminaszygus.com/#cur/subtext
+Page: https://gediminaszygus.com/cur/subtext/
 
 ### Panke
 
@@ -1096,7 +1096,7 @@ Artspace, 2013–15
 
 Berlin.
 
-Page: https://gediminaszygus.com/#cur/panke
+Page: https://gediminaszygus.com/cur/panke/
 
 ## Mixes
 
@@ -1116,7 +1116,7 @@ Image: Image from the show’s page on NTS
 - [August 2015, on SoundCloud](https://soundcloud.com/aqnb/nts-radio-unthinkable-august-7th-w-music-for-your-plants-jg-biberkopf)
 - [September 2015, with Malibu’s ‘Te Deseo’ mix, on SoundCloud](https://soundcloud.com/aqnb/nts-radios-unthinkable-w-tle-malibu-jgbiberkopf-september-4-mix)
 
-Page: https://gediminaszygus.com/#mixes/radio
+Page: https://gediminaszygus.com/mixes/radio/
 
 ### Mix for Rinse FM
 
@@ -1131,7 +1131,7 @@ Image: Photo via Rinse FM
 
 - [Listen on Rinse FM](https://www.rinse.fm/episodes/sophia-loizou-31-05-2026-2300)
 
-Page: https://gediminaszygus.com/#mixes/rinse
+Page: https://gediminaszygus.com/mixes/rinse/
 
 ### Ghost at the Bottom of the Ocean
 
@@ -1145,7 +1145,7 @@ Image: Artwork for the mix, via O Fluxo
 - [Listen on SoundCloud](https://soundcloud.com/vitrio/j-g-biberkopf-yen-chun-lin-ghost-at-the-bottom-of-ocean)
 - [O Fluxo](https://www.ofluxo.net/ghost-at-the-bottom-of-the-ocean-j-g-biberkopf-and-yen-chun-lin/)
 
-Page: https://gediminaszygus.com/#mixes/ofluxo
+Page: https://gediminaszygus.com/mixes/ofluxo/
 
 ### FACT mix 600
 
@@ -1159,7 +1159,7 @@ Image: Artwork for FACT mix 600, via FACT
 - [Listen on SoundCloud](https://soundcloud.com/180fact/fact-mix-600-j-g-biberkopf-may-17)
 - [Read on FACT](https://www.factmag.com/2017/05/08/j-g-biberkopf-fact-mix-knives/)
 
-Page: https://gediminaszygus.com/#mixes/fact
+Page: https://gediminaszygus.com/mixes/fact/
 
 ### Bleep Mix #146
 
@@ -1174,7 +1174,7 @@ Image: Hydrangea cover: Metahaven
 
 - [Listen on Bleep](https://bleep.com/features/bleep-mix-146-holly-childs-gediminas-zygus)
 
-Page: https://gediminaszygus.com/#mixes/bleep
+Page: https://gediminaszygus.com/mixes/bleep/
 
 ### Solid Steel Radio Show
 
@@ -1185,7 +1185,7 @@ Mix, 2018
 
 - [Listen on SoundCloud](https://soundcloud.com/ninja-tune/solid-steel-radio-show-1622018-hour-2-jg-biberkopf)
 
-Page: https://gediminaszygus.com/#mixes/solid
+Page: https://gediminaszygus.com/mixes/solid/
 
 ### Mix for POSTmatter
 
@@ -1196,4 +1196,4 @@ April 2017.
 
 - [Listen on SoundCloud](https://soundcloud.com/postmatter/jg-biberkopf-mix-for-postmatter)
 
-Page: https://gediminaszygus.com/#mixes/postmatter
+Page: https://gediminaszygus.com/mixes/postmatter/
