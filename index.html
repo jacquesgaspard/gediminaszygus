@@ -96,6 +96,18 @@ html{-webkit-text-size-adjust:100%}
 .root{min-height:100svh}
 @media (max-width:700px){.root{padding:22px 20px 80px;gap:36px 40px}}
 #about{scroll-margin-top:22px}
+/* Column titles with a hairline under each, hairlines between the columns while they sit side by side (the script sets l1 and l2), About as label and value rows (their go, 8 Dec 21:26) */
+.root{--line:rgba(0,0,0,.17)}
+.oldtype .pbar{display:block;margin:0 0 22px;padding:0 0 8px;border-bottom:1px solid var(--line);font-size:13px;line-height:18px;letter-spacing:.02em;font-weight:400;font-stretch:100%;text-transform:none;color:var(--ink)}
+.oldtype #about>.pbar{margin:0}
+#main,#about{align-self:stretch;position:relative}
+.root.l1 #main::before,.root.l2 #about::before{content:'';position:absolute;left:-26px;top:0;bottom:0;border-left:1px solid var(--line);pointer-events:none}
+.tbl{border-bottom:1px solid var(--line)}
+.tbl>div{display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:10px;border-top:1px solid var(--line);padding:6px 0 7px}
+.tbl>div>*{grid-column:2}
+.oldtype .tbl .lb{grid-column:1;grid-row:1;margin:0;color:var(--ink);font-size:inherit;letter-spacing:0}
+.tbl .lnk{display:block}
+.tbl .lnk a{display:block;width:fit-content}
 
 .js .pre{display:none}
 .pre article{margin:0 0 40px}
@@ -107,7 +119,7 @@ html{-webkit-text-size-adjust:100%}
 <div class="pair" style="flex: 4 1 818px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 44px 52px">
 <nav class="stick" id="nav" aria-label="Works" style="flex: 1 1 250px; min-width: 0">
-<h1 class="name"><span class="n1">Gediminas Žygus</span></h1>
+<h1 class="name pbar"><span class="n1">Gediminas Žygus</span></h1>
 <div class="secs" id="secs" role="group" aria-label="Sections"></div>
 <div id="rows"></div>
 <p class="note" id="note" hidden></p>
@@ -721,10 +733,13 @@ html{-webkit-text-size-adjust:100%}
 </div>
 </div>
 <aside class="about" id="about" aria-label="About" style="flex: 1 1 250px; min-width: 0">
+<div class="pbar" aria-hidden="true">About</div>
 <p>Gediminas Žygus (b. 1991) is a Lithuanian artist working across music, performance, film and installation. Their practice explores narrative design and the visceral, working at the edge where systems dissolve into sensation. Their work has been presented internationally at venues and institutions including the Venice Biennale, Wiener Staatsoper, Berlin Atonal, Palais de Tokyo, ICA London, Unsound and Taipei Fine Arts Museum, and commissioned by CHANEL. In 2026 they were a residency laureate of La Becque, Switzerland.</p>
-<div class="lb">Formerly J.G. Biberkopf</div>
+<div class="tbl">
+<div><div class="lb">Formerly</div><div>J.G. Biberkopf</div></div>
 <div><div class="lb">Contact</div><div><a class="em" data-u="sugyzg" data-d="moc.liamg" href="#"></a></div><div class="lnk"><a href="https://www.instagram.com/ggbiberkopf/">Instagram</a><a href="https://jgbiberkopf.bandcamp.com">Bandcamp</a><a href="https://soundcloud.com/gediminaszygus">SoundCloud</a><a href="https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns">Spotify</a></div></div>
 <div><div class="lb">Education</div><div>2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterdam</div></div>
+</div>
 <div><img src="img/portrait-mv-grade-ed8a73-1000.webp" srcset="img/portrait-mv-grade-ed8a73-600.webp 600w, img/portrait-mv-grade-ed8a73-1000.webp 1000w" sizes="(max-width: 700px) 90vw, 300px" width="1600" height="1600" alt="Gediminas Žygus, portrait" class="im" style="margin-bottom: 6px"><div class="credit">Photo: Mykolas Valantinas</div></div>
 </aside>
 </div>
@@ -750,6 +765,9 @@ const ITEMS = [{"id":"crypto","t":"works","y":"2022–","title":"Crypto","w":"Ho
   function syncAbout() {
     const a = $('about'), b = $('abt');
     if (a && b) b.hidden = !(a.offsetTop > a.previousElementSibling.offsetTop + 20);
+    const r = document.querySelector('.root'), n = $('nav'), m = $('main');
+    if (r && n && m) r.classList.toggle('l1', m.getBoundingClientRect().left > n.getBoundingClientRect().right);
+    if (r && a) r.classList.toggle('l2', a.getBoundingClientRect().left > a.previousElementSibling.getBoundingClientRect().right);
   }
   function srcset(im) { return im.v.map((v) => v[0] + ' ' + v[1] + 'w').join(', '); }
   function render(scroll) {
@@ -774,7 +792,7 @@ const ITEMS = [{"id":"crypto","t":"works","y":"2022–","title":"Crypto","w":"Ho
     const yy = y.charAt(0) >= '0' && y.charAt(0) <= '9' ? y : y.toLowerCase();
     const meta = [it.kind, yy].filter((x) => !!x).join(', ');
     const cap = (it.caps && it.caps[ix]) || (ix === 0 ? (it.credit || '') : (it.exCap || it.credit || ''));
-    let o = '<h2 class="wt">' + esc(it.title) + '</h2><div class="wb">' + esc(it.by || '') + '</div>';
+    let o = '<div class="pbar" aria-hidden="true">' + esc(def.label) + '</div><h2 class="wt">' + esc(it.title) + '</h2><div class="wb">' + esc(it.by || '') + '</div>';
     if (!imgs.length && def.id !== 'mixes' && !it.textOnly) o += '<div class="ph">[image to come]</div>';
     if (imgs.length) {
       const im = imgs[ix];
