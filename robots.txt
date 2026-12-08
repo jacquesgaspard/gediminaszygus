@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gediminaszygus.com/sitemap.xml
