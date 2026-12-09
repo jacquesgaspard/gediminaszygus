@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
 <title>OST Special · Gediminas Žygus</title>
 <link rel="preload" href="/fonts/archivo-narrow-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.className = "js"</script>
@@ -102,6 +103,8 @@ html{-webkit-text-size-adjust:100%}
 #about{scroll-margin-top:22px}
 /* Column titles with a hairline under each, hairlines between the columns while they sit side by side (the script sets l1 and l2), About as label and value rows (their go, 8 Dec 21:26) */
 .root{--line:rgba(0,0,0,.17)}
+.g-black{--ground:#000000;--ink:#ececec;--mute:#8a8a8a;--rule:rgba(255,255,255,.14);color-scheme:dark}
+.root.g-black{--line:rgba(255,255,255,.22)}
 .oldtype .pbar{display:block;margin:0 0 22px;padding:0 0 8px;border-bottom:1px solid var(--line);font-size:13px;line-height:18px;letter-spacing:.02em;font-weight:400;font-stretch:100%;text-transform:none;color:var(--ink)}
 .oldtype #about>.pbar{margin:0}
 #main,#about{align-self:stretch;position:relative}
@@ -146,10 +149,12 @@ html{-webkit-text-size-adjust:100%}
 .js .pre{display:none}
 .pre article{margin:0 0 40px}
 
+html{background:#000;color-scheme:dark}
+
 </style>
 </head>
 <body>
-<div class="root g-white oldtype">
+<div class="root g-black oldtype">
 <div class="pair" style="flex: 4 1 818px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 44px 52px">
 <nav class="stick" id="nav" aria-label="Works" style="flex: 1 1 250px; min-width: 0">
@@ -169,7 +174,7 @@ html{-webkit-text-size-adjust:100%}
 <div><div class="lb">Contact</div><div><a class="em" data-u="sugyzg" data-d="moc.liamg" href="#"></a></div><div class="lnk"><a href="https://www.instagram.com/ggbiberkopf/">Instagram</a><a href="https://jgbiberkopf.bandcamp.com">Bandcamp</a><a href="https://soundcloud.com/gediminaszygus">SoundCloud</a><a href="https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns">Spotify</a></div></div>
 <div><div class="lb">Education</div><div>2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterdam</div></div>
 </div>
-<div><img src="/img/portrait-mv-grade-ed8a73-1000.webp" srcset="/img/portrait-mv-grade-ed8a73-600.webp 600w, /img/portrait-mv-grade-ed8a73-1000.webp 1000w" sizes="(max-width: 700px) 90vw, 300px" width="1600" height="1600" alt="Gediminas Žygus, portrait" class="im" style="margin-bottom: 6px"><div class="credit">Photo: Mykolas Valantinas</div></div>
+<div><img src="/img/portrait-mv-seed1-a73c9d-1000.webp" srcset="/img/portrait-mv-seed1-a73c9d-600.webp 600w, /img/portrait-mv-seed1-a73c9d-1000.webp 1000w" sizes="(max-width: 700px) 90vw, 300px" width="1600" height="1600" alt="Gediminas Žygus, portrait" class="im" style="margin-bottom: 6px"><div class="credit">Photo: Mykolas Valantinas</div></div>
 </aside>
 </div>
 <script>
