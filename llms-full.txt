@@ -735,25 +735,6 @@ Image: Photos: Marian Furnica
 
 Page: https://gediminaszygus.com/comm/dances/
 
-### Coders
-
-Dir. Anastasia Sosunova
-Film, 2022
-
-HD video, sound, 16’30”, 2022. Shown in Ghost Ship, Anastasia Sosunova’s solo exhibition at Arsenal Gallery, Białystok, 2024.
-
-Part autoethnography, part documentary, with interviews and found footage. Coders follows “coding”, a late-Soviet treatment for addiction, now largely discredited and still practised in post-Soviet communities, which treats the body as a machine that can be reprogrammed. Anastasia Sosunova goes through the treatment herself to quit smoking, and the video finds its force in the faith and ritual shared by therapist and patient.
-
-Credits:
-- Video: Anastasia Sosunova
-- Soundtrack: Gediminas Žygus
-
-Image: Still from the video. Courtesy Anastasia Sosunova
-
-- [Anastasia Sosunova](https://anastasiasosunova.com/coders)
-
-Page: https://gediminaszygus.com/comm/coders/
-
 ### Chaos Theory
 
 Dir. Metahaven
@@ -793,24 +774,24 @@ Image: Photo: Juergen Teller, courtesy of CHANEL
 
 Page: https://gediminaszygus.com/comm/chanel/
 
-### Eurasia
+### Coders
 
-Dir. Metahaven
-Film, 2018
+Dir. Anastasia Sosunova
+Film, 2022
 
-Film, 64 minutes, 2018. Premiered at the Stedelijk Museum, Amsterdam, and the ICA, London, 2018–19; shown at MoMA, New York, April 2019.
+HD video, sound, 16’30”, 2022. Shown in Ghost Ship, Anastasia Sosunova’s solo exhibition at Arsenal Gallery, Białystok, 2024.
 
-Metahaven’s film moves into the mental and political space of Eurasia, looking at how ideology is made through language, space and cognition. Footage shot in the Southeastern Urals and in Macedonia meets archival material and animation, imagining a fractured continent run by self-learning data sites.
+Part autoethnography, part documentary, with interviews and found footage. Coders follows “coding”, a late-Soviet treatment for addiction, now largely discredited and still practised in post-Soviet communities, which treats the body as a machine that can be reprogrammed. Anastasia Sosunova goes through the treatment herself to quit smoking, and the video finds its force in the faith and ritual shared by therapist and patient.
 
 Credits:
-- By: Metahaven
-- Soundtrack contribution: Gediminas Žygus
+- Video: Anastasia Sosunova
+- Soundtrack: Gediminas Žygus
 
-Image: Still from Eurasia (Questions on Happiness), 2018. Courtesy Metahaven
+Image: Still from the video. Courtesy Anastasia Sosunova
 
-- [Garage](https://garagemca.org/en/event/film-premiere-eurasia-questions-on-happiness)
+- [Anastasia Sosunova](https://anastasiasosunova.com/coders)
 
-Page: https://gediminaszygus.com/comm/eurasia/
+Page: https://gediminaszygus.com/comm/coders/
 
 ### Hailweed
 
@@ -831,6 +812,25 @@ Image: Installation views, Auto Italia, London, 2016. Photos: Theo Cook
 - [Auto Italia](https://autoitaliasoutheast.org/projects/hailweed/)
 
 Page: https://gediminaszygus.com/comm/hailweed/
+
+### Eurasia
+
+Dir. Metahaven
+Film, 2018
+
+Film, 64 minutes, 2018. Premiered at the Stedelijk Museum, Amsterdam, and the ICA, London, 2018–19; shown at MoMA, New York, April 2019.
+
+Metahaven’s film moves into the mental and political space of Eurasia, looking at how ideology is made through language, space and cognition. Footage shot in the Southeastern Urals and in Macedonia meets archival material and animation, imagining a fractured continent run by self-learning data sites.
+
+Credits:
+- By: Metahaven
+- Soundtrack contribution: Gediminas Žygus
+
+Image: Still from Eurasia (Questions on Happiness), 2018. Courtesy Metahaven
+
+- [Garage](https://garagemca.org/en/event/film-premiere-eurasia-questions-on-happiness)
+
+Page: https://gediminaszygus.com/comm/eurasia/
 
 ## Video
 
@@ -914,19 +914,6 @@ Image: Still from the video
 
 Page: https://gediminaszygus.com/video/formless/
 
-### A Circle, A Spiral
-
-Lyric video by Metahaven
-Lyric video, 2020
-
-From the album Hydrangea.
-
-Image: Still from the video
-
-- [Watch on YouTube](https://youtu.be/jCRLnyVaKEc)
-
-Page: https://gediminaszygus.com/video/circle/
-
 ### Hydrangea’s Just the Password Though, Right?
 
 Lyric video by Metahaven
@@ -940,6 +927,19 @@ Image: Still from the video
 - [Watch on YouTube](https://youtu.be/7v11RxI8xWc)
 
 Page: https://gediminaszygus.com/video/password/
+
+### A Circle, A Spiral
+
+Lyric video by Metahaven
+Lyric video, 2020
+
+From the album Hydrangea.
+
+Image: Still from the video
+
+- [Watch on YouTube](https://youtu.be/jCRLnyVaKEc)
+
+Page: https://gediminaszygus.com/video/circle/
 
 ### Visions
 
@@ -961,7 +961,7 @@ Page: https://gediminaszygus.com/video/visions/
 
 ## Residencies
 
-Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Älvsbacka, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016).
+Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016).
 
 ### La Becque
 
