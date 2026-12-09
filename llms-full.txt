@@ -193,20 +193,6 @@ Image: Crypto, 21 May 2022. Still from documentation
 
 Page: https://gediminaszygus.com/works/manutention/
 
-### airgap
-
-In development, 2026–
-
-First performance at Café OTO, London, 19 February 2027, during the Inkling Rooms festival.
-
-airgap is a sonic situation made of four low bodies of sound and the space around them. Each body is a stack of sine waves, and together they make a chord. Inside the chord there is a slow pulse. It comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink, and now and then two of them come into tune for a moment.
-
-All of it comes from an instrument I have been building. Around the instrument is a compositional system that predicts my “taste”, whatever that is. It builds prototypes, and before I hear one it writes down what it expects me to make of it. I recompose the prototypes by hand.
-
-Image: Screenshots of the instrument, 2026
-
-Page: https://gediminaszygus.com/works/airgap/
-
 ### The Double
 
 With Holly Childs
@@ -226,6 +212,20 @@ Image: Photos: Gedvilė Tamošiūnaitė, Bärenzwinger, Berlin, 2021
 - [Palais de Tokyo](https://palaisdetokyo.com/en/evenement/the-double-holly-childs-et-gediminas-zygus/)
 
 Page: https://gediminaszygus.com/works/double/
+
+### airgap
+
+In development, 2026–
+
+First performance at Café OTO, London, 19 February 2027, during the Inkling Rooms festival.
+
+airgap is a sonic situation made of four low bodies of sound and the space around them. Each body is a stack of sine waves, and together they make a chord. Inside the chord there is a slow pulse. It comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink, and now and then two of them come into tune for a moment.
+
+All of it comes from an instrument I have been building. Around the instrument is a compositional system that predicts my “taste”, whatever that is. It builds prototypes, and before I hear one it writes down what it expects me to make of it. I recompose the prototypes by hand.
+
+Image: Screenshots of the instrument, 2026
+
+Page: https://gediminaszygus.com/works/airgap/
 
 ### Hold the Blue Wind with Open Palms
 
