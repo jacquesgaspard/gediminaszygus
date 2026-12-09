@@ -381,9 +381,7 @@ Credits:
 
 Audio excerpt: From Infinity To Here, excerpt
 
-Image: Cover: Maximage
-
-Image: The record with the book Ecosystems of Excess, designed by Maximage, with text by DeForrest Brown Jr.
+Image: The record with the book Ecosystems of Excess, designed by Maximage, with text by DeForrest Brown Jr. Image: Maximage
 
 - [Listen on Bandcamp](https://jgbiberkopf.bandcamp.com/album/ecologies-ii-ecosystems-of-excess)
 
@@ -418,9 +416,11 @@ Credits:
 
 Audio excerpt: Air, Coltan, Carbon, Lithium, excerpt
 
-Image: Cover: Joe Hamilton. Design and typography: Dinamo
-
 Image: Vinyl edition, Knives. Image: Dinamo
+
+Image: Back of the sleeve. Image: Dinamo
+
+Image: Cover: Joe Hamilton. Design and typography: Dinamo
 
 - [Listen on Bandcamp](https://jgbiberkopf.bandcamp.com/album/ecologies)
 
