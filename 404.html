@@ -159,7 +159,7 @@ html{background:#000;color-scheme:dark}
 <p>Gediminas Žygus (b. 1991) is a Lithuanian artist working across music, performance, film and installation. Their practice explores narrative design and the visceral, working at the edge where systems dissolve into sensation. Their work has been presented internationally at venues and institutions including the Venice Biennale, Wiener Staatsoper, Berlin Atonal, Palais de Tokyo, ICA London, Unsound and Taipei Fine Arts Museum, and commissioned by CHANEL. In 2026 they were a residency laureate of La Becque.</p>
 <div class="tbl">
 <div><div class="lb">Formerly</div><div>J.G. Biberkopf</div></div>
-<div><div class="lb">Contact</div><div><a class="em" data-u="sugyzg" data-d="moc.liamg" href="#"></a></div><div class="lnk"><a href="https://www.instagram.com/ggbiberkopf/">Instagram</a><a href="https://jgbiberkopf.bandcamp.com">Bandcamp</a><a href="https://soundcloud.com/gediminaszygus">SoundCloud</a><a href="https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns">Spotify</a></div></div>
+<div><div class="lb">Contact</div><div><a class="em" data-u="sugyzg" data-d="moc.liamg" href="#">Email</a></div><div class="lnk"><a href="https://www.instagram.com/ggbiberkopf/">Instagram</a><a href="https://jgbiberkopf.bandcamp.com">Bandcamp</a><a href="https://soundcloud.com/gediminaszygus">SoundCloud</a><a href="https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns">Spotify</a></div></div>
 <div><div class="lb">Education</div><div>2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterdam</div></div>
 </div>
 <div><img src="/img/portrait-mv-seed1-a73c9d-1000.webp" srcset="/img/portrait-mv-seed1-a73c9d-600.webp 600w, /img/portrait-mv-seed1-a73c9d-1000.webp 1000w" sizes="(max-width: 700px) 90vw, 300px" width="1600" height="1600" alt="Gediminas Žygus, portrait" class="im" style="margin-bottom: 6px"><div class="credit">Photo: Mykolas Valantinas</div></div>
@@ -365,7 +365,7 @@ const ITEMS = [{"id":"crypto","t":"works","y":"2022–","title":"Crypto","w":"Ho
   window.addEventListener('popstate', () => { route(); render('top'); });
   window.addEventListener('resize', syncAbout);
   const em = document.querySelector('a.em');
-  if (em) { const a = em.dataset.u.split('').reverse().join('') + '@' + em.dataset.d.split('').reverse().join(''); em.href = 'mailto:' + a; em.textContent = a; }
+  if (em) { const a = em.dataset.u.split('').reverse().join('') + '@' + em.dataset.d.split('').reverse().join(''); em.href = 'mailto:' + a; }
   route(); render(false);
 })();
 
