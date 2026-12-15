@@ -60,6 +60,9 @@ figcaption{font-size:12px;line-height:1.4;color:var(--muted);margin-top:8px}
 .play{min-width:38px;min-height:32px}
 .elapsed{min-width:62px;color:var(--muted);text-align:right}
 .player input{appearance:none;flex:1;min-width:0;margin:0;background:linear-gradient(to right,#eee var(--played,0%),#555 var(--played,0%)) 0 50% / 100% 1px no-repeat;height:32px;cursor:pointer;color:inherit}
+.touch-track{display:block;position:relative;min-width:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:ew-resize}
+.player .touch-track{flex:1}
+.touch-track input{display:block;width:100%;pointer-events:none}
 .player input::-webkit-slider-thumb{appearance:none;background:currentColor;width:2px;height:12px}
 .player input::-moz-range-thumb{border:0;border-radius:0;background:currentColor;width:2px;height:12px}
 #sideHead{justify-content:flex-start;gap:16px}
@@ -262,6 +265,7 @@ aside{container-type:inline-size}
   </aside>
 </div>
 <script id="data" type="application/json">{"groups":[{"id":"works","label":"Works","pre":"with "},{"id":"records","label":"Records","pre":""},{"id":"collab","label":"Collaborations","pre":"with "},{"id":"comm","label":"Commissions and soundtracks","pre":"for ","note":"Also sound design for EA Games and the NBA."},{"id":"video","label":"Video","pre":""},{"id":"res","label":"Residencies","pre":"","note":"Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016)."},{"id":"cur","label":"Curating and other work","pre":""},{"id":"mixes","label":"Mixes","pre":""},{"id":"instruments","label":"Instruments","pre":""}],"first":{"works":"airgap","records":"seed","collab":"cliff","comm":"chaos","video":"visions","cur":"faith","res":"labecque","mixes":"radio","instruments":"consequence"},"contact":[["Email","mailto:gzygus@gmail.com"],["Instagram","https://www.instagram.com/ggbiberkopf/"],["Bandcamp","https://jgbiberkopf.bandcamp.com"],["SoundCloud","https://soundcloud.com/gediminaszygus"],["Spotify","https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns"]],"about":"Gediminas Žygus (b. 1991) is a Lithuanian artist working across music, performance, film and installation. Their practice explores narrative design and the visceral, working at the edge where systems dissolve into sensation. Their work has been presented internationally at venues and institutions including the Venice Biennale, Wiener Staatsoper, Berlin Atonal, Palais de Tokyo, ICA London, Unsound and Taipei Fine Arts Museum. In 2026 they were a residency laureate of La Becque.","portrait":"/img/portrait-5dac2a338e.webp","items":[{"id":"consequence","title":"Consequence","kind":"MPE instrument","y":"2026","by":"","cr":[["Instrument and music","Gediminas Žygus"]],"order":[1,2,3],"ratio":"1672/802","pictures":[{"alt":"Four lines of light. Two are almost touching.","credit":"Consequence, pitch history. Two notes held to the end, 2026.","asset":"/img/consequence-1-01bfa90b16.png"},{"alt":"Three pitches hold while one of the middle voices rises from G to A.","credit":"Consequence, pitch history. The organ comes undone, and is put back, 2026.","asset":"/img/consequence-3-432b3826b9.png"},{"alt":"The notes change one at a time around a low sustained note.","credit":"Consequence, pitch history. The organ stops three times, 2026.","asset":"/img/consequence-2-c8e8561a07.png"}],"clips":[{"key":"two-notes","caption":"Two notes held to the end, excerpt","seconds":118},{"key":"the-organ-comes-undone","caption":"The organ comes undone, and is put back, excerpt","seconds":60},{"key":"the-organ-stops-three-times","caption":"The organ stops three times, excerpt","seconds":72}],"t":"instruments","text":"Two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.","long":["If I keep coming back to a note I can wear it out. Each time it’s a little softer, a little flatter. I can start the next piece with the note as I left it."],"rel":[["Crypto","crypto"],["Doppler Field","doppler"],["airgap","airgap"]],"where":"Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently.","credit":"Consequence, pitch history. Two notes held to the end, 2026."},{"id":"doppler","title":"Doppler Field","kind":"Spatial sound instrument","y":"2026","by":"","cr":[["Instrument","Gediminas Žygus"]],"order":[1,2],"ratio":"5/4","pictures":[{"alt":"Six coloured points at different distances from a listener.","credit":"Doppler Field, six sound sources in motion, 2026.","asset":"/img/doppler-1-652b2cab07.png"},{"alt":"Six sound sources above three oscillators controlling volume, low-pass filtering and echo send.","credit":"Doppler Field, three low-frequency oscillators controlling volume, low-pass filtering and echo send, 2026.","asset":"/img/doppler-2-47c77e42bf.png"}],"t":"instruments","text":"I can put the same sound in six places and give each copy a different speed. One is still coming towards you as another is already moving away. For a moment you hear the same sound at two different pitches.","rel":[["Related research, Tunnel","tunnel"],["Consequence","consequence"]],"long":[],"where":"Doppler Field is a spatial sampler that shifts pitch by varying the delay between each moving sound source and the listener in real time.","credit":"Doppler Field, six sound sources in motion, 2026."}],"links":["mailto:gzygus@gmail.com","https://www.instagram.com/ggbiberkopf/","https://jgbiberkopf.bandcamp.com","https://soundcloud.com/gediminaszygus","https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns","https://www.are.na/pancake-recipe/ongoing-wyrwmj-90ku"],"group":{"id":"instruments","label":"Instruments","pre":""}}</script>
+<script src="/portfolio/sliders.js"></script>
 <script>
 (()=>{
 'use strict';
@@ -521,7 +525,7 @@ function placeFilm(action='place'){
 function filmProgress({paused=true,ended=false,t=0,error=false,cc=false}={}){
   if(!screening)return;
   const d=current.film.seconds;
-  const now=ended?d:Math.min(d,t);
+  const now=filmSeek.dataset.dragging?Number(filmSeek.value):ended?d:Math.min(d,t);
   filmSeek.value=now;
   filmSeek.style.setProperty('--played',(100*now/d)+'%');
   filmSeek.setAttribute('aria-valuetext',fmt(now)+' of '+fmt(d));
@@ -559,6 +563,12 @@ function filmMode(on){
 watch.onclick=()=>filmMode(!screening);
 filmPlay.onclick=()=>sendFilm('toggle');
 filmSeek.oninput=()=>sendFilm('seek',Number(filmSeek.value));
+touchSlider(filmSeek,()=>{
+  const t=Number(filmSeek.value),d=current.film.seconds;
+  filmSeek.style.setProperty('--played',(100*t/d)+'%');
+  filmSeek.setAttribute('aria-valuetext',fmt(t)+' of '+fmt(d));
+  q('#filmTime').textContent=fmt(t)+' / '+fmt(d);
+},filmSeek.oninput);
 filmCC.onclick=()=>sendFilm('cc');
 for(const event of ['resize','scroll'])window.addEventListener(event,()=>placeFilm(),{passive:true});
 new ResizeObserver(()=>placeFilm()).observe(q('.frame'));
@@ -591,8 +601,8 @@ function player(i){
       if(msg.error){error.hidden=false;p.loaded=false;p.pending=null}
       if(msg.paused!==undefined)p.paused=msg.paused;
       if(msg.unloaded){p.loaded=false;p.pending=null}
-      if(msg.loaded){p.loaded=true;p.pending=null}
-      const t=msg.ended?d:Math.min(d,p.pending??msg.t??0);
+      if(msg.loaded){p.loaded=true;if(!slider.dataset.dragging)p.pending=null}
+      const t=slider.dataset.dragging?Number(slider.value):msg.ended?d:Math.min(d,p.pending??msg.t??0);
       slider.value=t;
       slider.style.setProperty('--played',(100*t/d)+'%');
       slider.setAttribute('aria-valuetext',fmt(t)+' of '+fmt(d));
@@ -601,6 +611,7 @@ function player(i){
       play.setAttribute('aria-label',play.textContent+' '+clip.caption);
     }
     play.onclick=()=>{error.hidden=true;post('toggle',p.pending)};
+    touchSlider(slider,()=>paint(),()=>slider.oninput());
     slider.oninput=()=>{
       p.pending=Number(slider.value);
       paint();
