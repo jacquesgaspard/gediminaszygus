@@ -45,7 +45,7 @@ Page: https://gediminaszygus.com/works/airgap/
 
 Related work:
 - [Crypto](https://gediminaszygus.com/works/crypto/)
-- [Another instrument, Consequence](https://gediminaszygus.com/instruments/consequence/)
+- [Consequence](https://gediminaszygus.com/instruments/consequence/)
 
 ### Crypto
 With Holly Childs
@@ -1688,11 +1688,11 @@ Page: https://gediminaszygus.com/mixes/postmatter/
 ### Consequence
 MPE instrument, 2026
 
+Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently.
+
 Two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.
 
 If I keep coming back to a note I can wear it out. Each time it’s a little softer, a little flatter. I can start the next piece with the note as I left it.
-
-Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently.
 
 Credits
 - Instrument and music: Gediminas Žygus
@@ -1713,9 +1713,9 @@ Related work:
 ### Doppler Field
 Spatial sound instrument, 2026
 
-I can put the same sound in six places and give each copy a different speed. One is still coming towards you as another is already moving away. For a moment you hear the same sound at two different pitches.
-
 Doppler Field is a spatial sampler that shifts pitch by varying the delay between each moving sound source and the listener in real time.
+
+I can put the same sound in six places and give each copy a different speed. One is still coming towards you as another is already moving away. For a moment you hear the same sound at two different pitches.
 
 Credits
 - Instrument: Gediminas Žygus
