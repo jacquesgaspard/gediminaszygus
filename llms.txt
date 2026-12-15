@@ -10,7 +10,7 @@ Education: 2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterda
 
 ## Full text
 
-- [Everything on the website as one Markdown file](https://gediminaszygus.com/llms-full.txt): every work, record, collaboration, commission, video, residency and mix, with dates, venues, credits and links
+- [Everything on the website as one Markdown file](https://gediminaszygus.com/llms-full.txt): every work, record, collaboration, commission, video, residency, mix and instrument, with dates, venues, credits and links
 - [Website](https://gediminaszygus.com/)
 
 ## Works
@@ -56,7 +56,7 @@ Education: 2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterda
 - [Not your Phone](https://gediminaszygus.com/comm/phone/) Dir. Kani Marouf. Film, in progress, 2026
 - [Dances for the Future](https://gediminaszygus.com/comm/dances/) By Robert Binet. Ballet, 2025
 - [Coders](https://gediminaszygus.com/comm/coders/) Dir. Anastasia Sosunova. Film, 2022
-- [Hailweed](https://gediminaszygus.com/comm/hailweed/) For Auto Italia. Exhibition, 2016
+- [Hailweed](https://gediminaszygus.com/comm/hailweed/) For the Research Center for Proxy Politics. Exhibition, 2016
 
 ## Video
 
@@ -90,9 +90,15 @@ Education: 2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterda
 - [Ghost at the Bottom of the Ocean](https://gediminaszygus.com/mixes/ofluxo/) As J.G. Biberkopf, with Yen Chun Lin, for O Fluxo. Mix and video, 2024
 - [Mix for Sophia Loizou’s show](https://gediminaszygus.com/mixes/rinse/) Guest on Sophia Loizou’s show. Mix, 2026
 - [FACT mix 600](https://gediminaszygus.com/mixes/fact/) As J.G. Biberkopf, for FACT. Mix, 2017
+- [Secret Thirteen Mix 202](https://gediminaszygus.com/mixes/secret/) As J.G. Biberkopf, for Secret Thirteen. Mix, 2016
 - [Bleep Mix #146](https://gediminaszygus.com/mixes/bleep/) With Holly Childs, for Bleep. Mix, 2020
 - [Solid Steel Radio Show](https://gediminaszygus.com/mixes/solid/) As J.G. Biberkopf, for Ninja Tune. Mix, 2018
 - [Mix for POSTmatter](https://gediminaszygus.com/mixes/postmatter/) As J.G. Biberkopf. Mix, 2017
+
+## Instruments
+
+- [Consequence](https://gediminaszygus.com/instruments/consequence/) MPE instrument, 2026
+- [Doppler Field](https://gediminaszygus.com/instruments/doppler/) Spatial sound instrument, 2026
 
 ## Profiles
 

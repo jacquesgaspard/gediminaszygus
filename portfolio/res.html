@@ -158,6 +158,49 @@ aside{container-type:inline-size}
 #works [aria-current] .mediaMark,#works button:hover .mediaMark,#works button:focus-visible .mediaMark{color:var(--type)}
 #works .mediaMark:empty{justify-content:center;min-width:10px}
 #works .mediaMark:empty::before{border-left-width:6px;border-block-width:4px}
+.links>*,#identity a,#copy a,.inline,.unfold summary {
+  text-decoration:underline;
+  text-decoration-color:#8e8e8e;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+  text-decoration-skip-ink:auto;
+}
+.links>*:is(:hover,:focus-visible),#identity a:is(:hover,:focus-visible),#copy a:is(:hover,:focus-visible),.inline:is(:hover,:focus-visible),.unfold summary:is(:hover,:focus-visible){
+  color:var(--type);text-decoration-color:var(--type)
+}
+.inline{display:inline;white-space:normal;line-height:inherit;text-align:inherit}
+#copy[data-work="newman"] blockquote{font-size:16px;line-height:1.45;font-style:normal;margin-top:22px}
+#copy[data-work="newman"] blockquote+.source{margin-top:7px}
+#copy .passage{margin-top:19px;-webkit-font-smoothing:antialiased}
+#copy .passage:first-child{margin-top:0}
+#copy .passage .source{margin-top:5px}
+#copy .passage .source a{color:#aaa}
+#copy .passage .source a:is(:hover,:focus-visible){color:var(--type)}
+.unfold{font:400 14px/1.49 'Helvetica Neue',Helvetica,Arial,sans-serif}
+.unfold summary{min-height:44px;width:fit-content;cursor:pointer;line-height:44px}
+.unfold summary::marker{font-size:10px;color:var(--muted)}
+.unfold summary:focus-visible{outline:1px solid var(--type);outline-offset:3px}
+#copy ol{margin:8px 0 0;padding-inline-start:1.6em}
+#copy li{margin-bottom:6px;padding-inline-start:.35em}
+.unfold li::marker{font-size:12px;color:#999;font-variant-numeric:tabular-nums}
+#copy .event-order{font:400 16px/1.45 var(--serif);margin-top:26px}
+.event-order p+p{margin-top:9px}
+.event-order .unfold p{margin-block:10px}
+.event-order .unfold .source{margin-top:20px}
+#copy .event-order .unfold{font-size:14px}
+#copy .event-order .unfold p:nth-child(2){margin-top:2px}
+@media (max-width:780px){#copy .tracklist{font-size:15px}}
+
+
+#copy .event-order,#copy .event-order .unfold{font:inherit;-webkit-font-smoothing:antialiased}
+#copy .event-order p,#copy .event-order li{font-family:inherit;font-weight:400;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:none;color:inherit}
+#copy .event-order p:first-child{margin-top:0}
+#copy .event-order .unfold p.source{font:inherit;color:var(--muted);margin:24px 0 0}
+#copy .event-order .unfold p.label{margin-top:6px}
+#copy .event-order .unfold summary{font:inherit;line-height:44px;text-transform:none;letter-spacing:inherit}
+#copy[data-work="faith"] .event-order>p:first-child{font-variant-numeric:tabular-nums}
+#copy[data-work="phone"] .source+p,#copy[data-work="fascia"] .source+p{margin-top:20px}
+
 </style>
 </head>
 <body>
@@ -218,7 +261,7 @@ aside{container-type:inline-size}
     </div>
   </aside>
 </div>
-<script id="data" type="application/json">{"items":[{"id":"labecque","t":"res","y":"2026","title":"La Becque","sub":"2026","by":"Principal Program, with Yen Chun Lin","kind":"Residency","where":"La Tour-de-Peilz, Switzerland, January to March 2026. Open studios on 21 March 2026.","text":"At the open studios the work in progress was a sound installation heard in a series of listening sessions.","credit":"Photo: Aurélien Haslebacher, La Becque, 2026","long":["In the quietness of winter, some life forms seem to hibernate; in the darkness of the tunnel, they are dreaming. During the residency at La Becque, we continued our work on Tunnel.","The “oceanic unknown” is an intimate feeling within the ocean’s darkness – a space of dissolved bodies and dreams, where sensation is shaped by emotion and feeling rather than by light. Beneath the surface, all life forms are held by the same water, the same vibrations transmitted through the ocean, the same memories of a collective consciousness. By listening to the memories that flow within tunnels, our project engages with darkness, chaotic synchronization, cross-species intimacy, and spectral entities – seeking a state of existence akin to the ocean.","Sonically, our work explores the relationship between representation and the embodied feeling and memory of hybrid places, environments, regions, dimensions, and realities – the hardly graspable traces of sound, emotion, and understanding carried from a dream into a waking body. As if entering a tunnel, the sound of the previous environment is vacuumed into abstraction, leaving only frequencies felt in the body. As eyes search for recognizable shapes in the darkness and gradually give up grasping, the ears begin to see."],"src":"From our residency statement, La Becque, 2026.","ar":"ar45","pictures":[{"credit":"Photo: Aurélien Haslebacher, La Becque, 2026","alt":"La Becque, 1 / 4","asset":"/img/labecque-3-a35941-800.webp","srcset":"/img/labecque-3-a35941-800.webp 800w, /img/labecque-3-a35941-1200.webp 1200w"},{"credit":"In the studio at La Becque. Photos: Aurélien Haslebacher","alt":"La Becque, 4 / 4","asset":"/img/labecque-studio-6-4636f9-800.webp"},{"credit":"In the studio at La Becque. Photos: Aurélien Haslebacher","alt":"La Becque, 2 / 4","asset":"/img/labecque-studio-9-f60920-800.webp"}],"order":[1,2,3],"ratio":"4/5","rel":[["Shell Sea Spiral Scry","seashell"],["Tunnel","tunnel"],["Hold the Blue Wind with Open Palms","holdblue"]],"relatedFirst":true,"cr":[["Sound sketches","Gediminas Žygus, La Becque, Switzerland, and Muckhart Shed, Scotland, 2026."]],"clips":[{"key":"labecque-1","caption":"Sketch 1","seconds":120},{"key":"labecque-2","caption":"Sketch 2","seconds":120},{"key":"labecque-3","caption":"Sketch 3","seconds":120}]},{"id":"ulysses","t":"res","y":"2025","title":"ULYSSES at Rupert","sub":"2025","by":"With Yen Chun Lin","kind":"Residency","where":"Rupert, Vilnius, August 2025. Presented at Articulations 9, Draugų vardai, Vilnius, 21 August 2025.","text":"A research residency with Yen Chun Lin at Rupert in Vilnius, at the start of a new body of work together. On 21 August we previewed it at Articulations 9, Rupert’s evening for its residents, which we shared with Nazanin Noori, and talked through the research with JL Murtaugh, Rupert’s curator of residencies and public programmes. The residency was part of Rupert’s work in the ULYSSES Platform, which supports long-term collaborations.","links":[["Rupert, Articulations 9 ↗","https://rupert.lt/documentation-of-articulations-pt-9-nazanin-noori-gediminas-zygus-yen-chun-lin/"],["ULYSSES at Rupert ↗","https://rupert.lt/ulysses/"]],"credit":"Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej Vasilenko, courtesy of Rupert","ar":"ar32","pictures":[{"credit":"Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej Vasilenko, courtesy of Rupert","alt":"ULYSSES at Rupert, 1 / 2","asset":"/img/dsc05547-vasilenko-1e285c-800.webp","srcset":"/img/dsc05547-vasilenko-1e285c-800.webp 800w, /img/dsc05547-vasilenko-1e285c-1200.webp 1200w, /img/dsc05547-vasilenko-1e285c-1600.webp 1600w"},{"credit":"Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej Vasilenko, courtesy of Rupert","alt":"ULYSSES at Rupert, 2 / 2","asset":"/img/dsc05590-vasilenko-7215e9-800.webp","srcset":"/img/dsc05590-vasilenko-7215e9-800.webp 800w, /img/dsc05590-vasilenko-7215e9-1200.webp 1200w, /img/dsc05590-vasilenko-7215e9-1600.webp 1600w"}],"order":[1,2],"ratio":"3/2","rel":[["Shell Sea Spiral Scry","seashell"],["Tunnel","tunnel"],["Hold the Blue Wind with Open Palms","holdblue"]],"relatedFirst":true},{"id":"monom","t":"res","y":"2023, 2024","title":"MONOM","sub":"2023, 2024","by":"With Yen Chun Lin","kind":"Studio residency","where":"MONOM (4DSOUND), Berlin.","text":"Forty hours in MONOM’s studio with the sound engineer Shehryar Ahmad, making the spatial mix of Tunnel and adapting it to twelve channels for Taipei Fine Arts Museum.","credit":"Photo: Yen Chun Lin","ar":"ar43","pictures":[{"credit":"Photo: Yen Chun Lin","alt":"MONOM, 1 / 1","asset":"/img/monom-6916a8-800.webp","srcset":"/img/monom-6916a8-800.webp 800w, /img/monom-6916a8-1200.webp 1200w, /img/monom-6916a8-1600.webp 1600w"}],"order":[1],"ratio":"4/3"},{"id":"oxsalon","t":"res","y":"2023","title":"0xSalon at Trust","sub":"2023","by":"Trust, Berlin","kind":"Residency","text":"The residency looked at design as a lens on how it shapes reality, cognition and power, focused on AI creativity and self-definition, with a discussion of “thinking machine creativity” through Pauline Oliveros. Parts of The Seed, The Sinkhole, The Flower and The Flare were made here. I also led the workshop Quantum Listening.","credit":"Image via 0xSalon","ar":"ar11","pictures":[{"credit":"Image via 0xSalon","alt":"0xSalon at Trust, 1 / 1","asset":"/img/oxsalon-e17e78-800.webp","srcset":"/img/oxsalon-e17e78-800.webp 800w, /img/oxsalon-e17e78-1200.webp 1200w, /img/oxsalon-e17e78-1600.webp 1600w"}],"order":[1],"ratio":"1/1"}],"group":{"id":"res","label":"Residencies","pre":"","note":"Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016)."},"groups":[{"id":"works","label":"Works","pre":"with "},{"id":"records","label":"Records","pre":""},{"id":"collab","label":"Collaborations","pre":"with "},{"id":"comm","label":"Commissions and soundtracks","pre":"for ","note":"Also sound design for EA Games and the NBA."},{"id":"video","label":"Video","pre":""},{"id":"res","label":"Residencies","pre":"","note":"Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016)."},{"id":"cur","label":"Curating and other work","pre":""},{"id":"mixes","label":"Mixes","pre":""}],"first":{"works":"airgap","records":"seed","collab":"cliff","comm":"chaos","video":"visions","cur":"faith","res":"labecque","mixes":"radio"},"contact":[["Email","mailto:gzygus@gmail.com"],["Instagram","https://www.instagram.com/ggbiberkopf/"],["Bandcamp","https://jgbiberkopf.bandcamp.com"],["SoundCloud","https://soundcloud.com/gediminaszygus"],["Spotify","https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns"]],"about":"Gediminas Žygus (b. 1991) is a Lithuanian artist working across music, performance, film and installation. Their practice explores narrative design and the visceral, working at the edge where systems dissolve into sensation. Their work has been presented internationally at venues and institutions including the Venice Biennale, Wiener Staatsoper, Berlin Atonal, Palais de Tokyo, ICA London, Unsound and Taipei Fine Arts Museum. In 2026 they were a residency laureate of La Becque.","portrait":"/img/portrait-5dac2a338e.webp","links":["mailto:gzygus@gmail.com","https://www.instagram.com/ggbiberkopf/","https://jgbiberkopf.bandcamp.com","https://soundcloud.com/gediminaszygus","https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns","https://rupert.lt/documentation-of-articulations-pt-9-nazanin-noori-gediminas-zygus-yen-chun-lin/","https://rupert.lt/ulysses/"]}</script>
+<script id="data" type="application/json">{"items":[{"id":"labecque","t":"res","y":"2026","title":"La Becque","sub":"2026","by":"Principal Program, with Yen Chun Lin","kind":"Residency","where":"La Tour-de-Peilz, Switzerland, January to March 2026. Open studios on 21 March 2026.","text":"At the open studios the work in progress was a sound installation heard in a series of listening sessions.","credit":"Photo: Aurélien Haslebacher, La Becque, 2026","long":["In the quietness of winter, some life forms seem to hibernate; in the darkness of the tunnel, they are dreaming. During the residency at La Becque, we continued our work on Tunnel.","The “oceanic unknown” is an intimate feeling within the ocean’s darkness – a space of dissolved bodies and dreams, where sensation is shaped by emotion and feeling rather than by light. Beneath the surface, all life forms are held by the same water, the same vibrations transmitted through the ocean, the same memories of a collective consciousness. By listening to the memories that flow within tunnels, our project engages with darkness, chaotic synchronization, cross-species intimacy, and spectral entities – seeking a state of existence akin to the ocean.","Sonically, our work explores the relationship between representation and the embodied feeling and memory of hybrid places, environments, regions, dimensions, and realities – the hardly graspable traces of sound, emotion, and understanding carried from a dream into a waking body. As if entering a tunnel, the sound of the previous environment is vacuumed into abstraction, leaving only frequencies felt in the body. As eyes search for recognizable shapes in the darkness and gradually give up grasping, the ears begin to see."],"src":"From our residency statement, La Becque, 2026.","ar":"ar45","pictures":[{"credit":"Photo: Aurélien Haslebacher, La Becque, 2026","alt":"La Becque, 1 / 4","asset":"/img/labecque-3-a35941-800.webp","srcset":"/img/labecque-3-a35941-800.webp 800w, /img/labecque-3-a35941-1200.webp 1200w"},{"credit":"In the studio at La Becque. Photos: Aurélien Haslebacher","alt":"La Becque, 4 / 4","asset":"/img/labecque-studio-6-4636f9-800.webp"},{"credit":"In the studio at La Becque. Photos: Aurélien Haslebacher","alt":"La Becque, 2 / 4","asset":"/img/labecque-studio-9-f60920-800.webp"}],"order":[1,2,3],"ratio":"4/5","rel":[["Shell Sea Spiral Scry","seashell"],["Tunnel","tunnel"],["Hold the Blue Wind with Open Palms","holdblue"]],"relatedFirst":true,"cr":[["Sound sketches","Gediminas Žygus, La Becque, Switzerland, and Muckhart Shed, Scotland, 2026."]],"clips":[{"key":"labecque-1","caption":"Sketch 1","seconds":120},{"key":"labecque-2","caption":"Sketch 2","seconds":120},{"key":"labecque-3","caption":"Sketch 3","seconds":120}]},{"id":"ulysses","t":"res","y":"2025","title":"ULYSSES at Rupert","sub":"2025","by":"With Yen Chun Lin","kind":"Residency","where":"Rupert, Vilnius, August 2025. Presented at Articulations 9, Draugų vardai, Vilnius, 21 August 2025.","text":"A research residency with Yen Chun Lin at Rupert in Vilnius, at the start of a new body of work together. On 21 August we previewed it at Articulations 9, Rupert’s evening for its residents, which we shared with Nazanin Noori, and talked through the research with JL Murtaugh, Rupert’s curator of residencies and public programmes. The residency was part of Rupert’s work in the ULYSSES Platform, which supports long-term collaborations.","links":[["Rupert, Articulations 9 ↗","https://rupert.lt/documentation-of-articulations-pt-9-nazanin-noori-gediminas-zygus-yen-chun-lin/"],["ULYSSES at Rupert ↗","https://rupert.lt/ulysses/"]],"credit":"Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej Vasilenko, courtesy of Rupert","ar":"ar32","pictures":[{"credit":"Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej Vasilenko, courtesy of Rupert","alt":"ULYSSES at Rupert, 1 / 2","asset":"/img/dsc05547-vasilenko-1e285c-800.webp","srcset":"/img/dsc05547-vasilenko-1e285c-800.webp 800w, /img/dsc05547-vasilenko-1e285c-1200.webp 1200w, /img/dsc05547-vasilenko-1e285c-1600.webp 1600w"},{"credit":"Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej Vasilenko, courtesy of Rupert","alt":"ULYSSES at Rupert, 2 / 2","asset":"/img/dsc05590-vasilenko-7215e9-800.webp","srcset":"/img/dsc05590-vasilenko-7215e9-800.webp 800w, /img/dsc05590-vasilenko-7215e9-1200.webp 1200w, /img/dsc05590-vasilenko-7215e9-1600.webp 1600w"}],"order":[1,2],"ratio":"3/2","rel":[["Shell Sea Spiral Scry","seashell"],["Tunnel","tunnel"],["Hold the Blue Wind with Open Palms","holdblue"]],"relatedFirst":true},{"id":"monom","t":"res","y":"2023, 2024","title":"MONOM","sub":"2023, 2024","by":"With Yen Chun Lin","kind":"Studio residency","where":"MONOM (4DSOUND), Berlin.","text":"Forty hours in MONOM’s studio with the sound engineer Shehryar Ahmad, making the spatial mix of Tunnel and adapting it to twelve channels for Taipei Fine Arts Museum.","credit":"Photo: Yen Chun Lin","ar":"ar43","pictures":[{"credit":"Photo: Yen Chun Lin","alt":"MONOM, 1 / 1","asset":"/img/monom-6916a8-800.webp","srcset":"/img/monom-6916a8-800.webp 800w, /img/monom-6916a8-1200.webp 1200w, /img/monom-6916a8-1600.webp 1600w"}],"order":[1],"ratio":"4/3","rel":[["The installation, Tunnel","tunnel"]]},{"id":"oxsalon","t":"res","y":"2023","title":"0xSalon at Trust","sub":"2023","by":"Trust, Berlin","kind":"Residency","text":"Parts of The Seed, The Sinkhole, The Flower and The Flare were made here. I also led the workshop Quantum Listening.","credit":"Image via 0xSalon","ar":"ar11","pictures":[{"credit":"Image via 0xSalon","alt":"0xSalon at Trust, 1 / 1","asset":"/img/oxsalon-e17e78-800.webp","srcset":"/img/oxsalon-e17e78-800.webp 800w, /img/oxsalon-e17e78-1200.webp 1200w, /img/oxsalon-e17e78-1600.webp 1600w"}],"order":[1],"ratio":"1/1","long":["The residency looked at design as a lens on how it shapes reality, cognition and power, focused on machine learning creativity and self-definition, with a discussion of “thinking machine creativity” through Pauline Oliveros."],"inline":[["The Seed, The Sinkhole, The Flower and The Flare","seed","copy"],["Quantum Listening","https://www.are.na/pancake-recipe/quantum-listening-prompt-box","copy"]]}],"group":{"id":"res","label":"Residencies","pre":"","note":"Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016)."},"groups":[{"id":"works","label":"Works","pre":"with "},{"id":"records","label":"Records","pre":""},{"id":"collab","label":"Collaborations","pre":"with "},{"id":"comm","label":"Commissions and soundtracks","pre":"for ","note":"Also sound design for EA Games and the NBA."},{"id":"video","label":"Video","pre":""},{"id":"res","label":"Residencies","pre":"","note":"Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016)."},{"id":"cur","label":"Curating and other work","pre":""},{"id":"mixes","label":"Mixes","pre":""},{"id":"instruments","label":"Instruments","pre":""}],"first":{"works":"airgap","records":"seed","collab":"cliff","comm":"chaos","video":"visions","cur":"faith","res":"labecque","mixes":"radio","instruments":"consequence"},"contact":[["Email","mailto:gzygus@gmail.com"],["Instagram","https://www.instagram.com/ggbiberkopf/"],["Bandcamp","https://jgbiberkopf.bandcamp.com"],["SoundCloud","https://soundcloud.com/gediminaszygus"],["Spotify","https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns"]],"about":"Gediminas Žygus (b. 1991) is a Lithuanian artist working across music, performance, film and installation. Their practice explores narrative design and the visceral, working at the edge where systems dissolve into sensation. Their work has been presented internationally at venues and institutions including the Venice Biennale, Wiener Staatsoper, Berlin Atonal, Palais de Tokyo, ICA London, Unsound and Taipei Fine Arts Museum. In 2026 they were a residency laureate of La Becque.","portrait":"/img/portrait-5dac2a338e.webp","links":["mailto:gzygus@gmail.com","https://www.instagram.com/ggbiberkopf/","https://jgbiberkopf.bandcamp.com","https://soundcloud.com/gediminaszygus","https://open.spotify.com/artist/4FZJ3pueTsUnKqySSTjnns","https://rupert.lt/documentation-of-articulations-pt-9-nazanin-noori-gediminas-zygus-yen-chun-lin/","https://rupert.lt/ulysses/","https://www.are.na/pancake-recipe/quantum-listening-prompt-box"]}</script>
 <script>
 (()=>{
 'use strict';
@@ -306,6 +349,61 @@ if(preview){
   panel.append(bar,q('#portrait').closest('figure'));
   q('main').after(panel);
 }
+function linked(node,word,dest){
+  const tree=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+  let t;
+  while(t=tree.nextNode()){
+    const n=t.data.indexOf(word);
+    if(n===-1||t.parentNode.closest('a,button'))continue;
+    const external=dest.startsWith('https://');
+    const a=external?href([word,dest]):button(word,()=>nav(dest));
+    a.className='inline';
+    if(!external)a.dataset.related=dest;
+    const middle=t.splitText(n);
+    middle.splitText(word.length);
+    middle.replaceWith(a);
+    return;
+  }
+}
+function reading(i,copy){
+  copy.dataset.work=i.id;
+  for(const s of i.after||[])copy.append(el('p','',s));
+  for(const [text,by,path] of i.passages||[]){
+    const part=el('div','passage');
+    const byline=el('p','source');
+    byline.append(href([by,path]));
+    part.append(el('p','','“'+text+'”'),byline);
+    copy.append(part);
+  }
+  for(const [word,dest,field] of i.inline||[]){
+    const node=field==='where'?q('#details>div>p:nth-child(2)'):copy;
+    if(node)linked(node,word,dest);
+  }
+  if(i.orderText){
+    const [title,date,pre,...text]=i.orderText;
+    const order=el('div','event-order');
+    order.append(el('p','label',title),el('p','',date),el('p','',pre));
+    const clauses=el('ol');
+    for(const s of text.slice(0,4))clauses.append(el('li','',s));
+    const annex=el('details','unfold');
+    annex.append(el('summary','label','Annexes 1 to 4'));
+    for(const s of text.slice(4)){
+      const style=s.startsWith('Annex ')?'source':s===s.toUpperCase()?'label':'';
+      annex.append(el('p',style,s));
+    }
+    order.append(clauses,annex);copy.append(order);
+  }
+  if(i.tracks?.length){
+    const list=el('details','unfold tracklist');
+    const rows=el('ol');
+    list.append(el('summary','label',i.listTitle||'Tracklist'));
+    for(const line of i.tracks)rows.append(el('li','',line));
+    list.append(rows);
+    const section=copy.querySelector('section');
+    copy.insertBefore(list,section);
+  }
+}
+
 function details(i){
   const node=q('#details'),meta=el('div');
   meta.append(el('p','kind label',[i.kind,i.y].filter(Boolean).join(', ')));
@@ -536,6 +634,7 @@ function show({id,bio:showAbout,home}){
     if(i.src)copy.append(el('p','source',i.src));
     if(i.quote)copy.append(el('blockquote','',i.quote),el('p','source',i.quoteBy));
     details(i);
+    reading(i,copy);
   }
   if(bio&&!showAbout)player(i);
   bio=showAbout;pageHome=home;
