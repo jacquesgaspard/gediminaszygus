@@ -218,7 +218,7 @@ aside{container-type:inline-size}
 #ag-fields label{min-width:0;display:grid;white-space:nowrap;grid-template-columns:86px minmax(0,1fr);align-items:center;color:#aaa;height:39px;cursor:ew-resize}
 #ag-fields label:nth-child(even){grid-template-columns:67px minmax(0,1fr)}
 #ag-fields label:is(:hover,:focus-within),#ag-fields .changed{color:var(--type)}
-#ag-fields input{appearance:none;display:block;margin:0;height:38px;min-width:0;width:100%;background:linear-gradient(90deg,#565656 0 var(--from,50%),#bbb var(--from,50%) var(--to,50%),#565656 var(--to,50%) 100%) center/100% 1px no-repeat;color:#eee;cursor:ew-resize;touch-action:pan-y}
+#ag-fields input{appearance:none;display:block;margin:0;height:38px;min-width:0;width:100%;background:linear-gradient(90deg,#565656 0 var(--from,50%),#bbb var(--from,50%) var(--to,50%),#565656 var(--to,50%) 100%) center/100% 1px no-repeat;color:#eee;cursor:ew-resize;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 #ag-fields input::-webkit-slider-thumb{appearance:none;background:currentColor;width:2px;height:13px}
 #ag-fields input::-moz-range-thumb{border:0;border-radius:0;background:currentColor;width:2px;height:13px}
 .ag-actions{justify-content:space-between;color:var(--muted);margin-top:2px}
@@ -788,6 +788,24 @@ const airgap=(()=>{
   const defaults=()=>{release();controls.forEach(centre)};
   for(const input of controls){
     input.oninput=()=>update(input);
+    // Track a finger across the whole range, independently of the narrow thumb.
+    let finger=null;
+    const slide=e=>{
+      if(e.cancelable)e.preventDefault();
+      if(e.type==='touchstart'&&finger===null)finger=e.changedTouches[0].identifier;
+      const point=Array.from(e.changedTouches).find(t=>t.identifier===finger);
+      if(!point)return;
+      const rect=input.getBoundingClientRect();
+      const fraction=Math.max(0,Math.min(1,(point.clientX-rect.left)/rect.width));
+      const before=input.value;
+      input.value=String(Math.round(+input.min+fraction*(input.max-input.min)));
+      if(input.value!==before)update(input);
+    };
+    const finish=e=>{
+      if(Array.from(e.changedTouches).some(t=>t.identifier===finger))finger=null;
+    };
+    for(const name of ['touchstart','touchmove'])input.addEventListener(name,slide,{passive:false});
+    for(const name of ['touchend','touchcancel'])input.addEventListener(name,finish,{passive:true});
     input.ondblclick=()=>centre(input);
     input.onkeydown=e=>{if(e.key==='0'){e.preventDefault();centre(input)}};
   }
