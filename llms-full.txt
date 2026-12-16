@@ -1010,6 +1010,26 @@ Page: https://gediminaszygus.com/video/handaxe/
 Related work:
 - [The performance, Gnarled Roots of a Creation Theory](https://gediminaszygus.com/works/gnarled/)
 
+### Hydrangea’s Just the Password Though, Right?
+Dir. Metahaven
+Lyric video, 2020
+
+From the album Hydrangea. The first single, announced with the record on FACT, 21 October 2020.
+
+Credits
+- Music and text: Holly Childs and Gediminas Žygus
+
+Image: Still from the video
+
+- [Read on FACT ↗](https://www.factmag.com/2020/10/21/holly-childs-gediminas-zygus-hydrangea/)
+- [Watch full video on YouTube ↗](https://youtu.be/7v11RxI8xWc)
+
+Page: https://gediminaszygus.com/video/password/
+
+Related work:
+- [The record, Hydrangea](https://gediminaszygus.com/records/hydrangearec/)
+- [Instrumental version, CHANEL](https://gediminaszygus.com/comm/chanel/)
+
 ### A Circle, A Spiral
 Dir. Metahaven
 Lyric video, 2020
@@ -1049,26 +1069,6 @@ Page: https://gediminaszygus.com/video/formless/
 Related work:
 - [The record, Hydrangea](https://gediminaszygus.com/records/hydrangearec/)
 - [Listen to ‘Formless’ in the performance](https://gediminaszygus.com/works/hydrangea/)
-
-### Hydrangea’s Just the Password Though, Right?
-Dir. Metahaven
-Lyric video, 2020
-
-From the album Hydrangea. The first single, announced with the record on FACT, 21 October 2020.
-
-Credits
-- Music and text: Holly Childs and Gediminas Žygus
-
-Image: Still from the video
-
-- [Read on FACT ↗](https://www.factmag.com/2020/10/21/holly-childs-gediminas-zygus-hydrangea/)
-- [Watch on YouTube ↗](https://youtu.be/7v11RxI8xWc)
-
-Page: https://gediminaszygus.com/video/password/
-
-Related work:
-- [The record, Hydrangea](https://gediminaszygus.com/records/hydrangearec/)
-- [Instrumental version, CHANEL](https://gediminaszygus.com/comm/chanel/)
 
 ## Residencies
 
@@ -1207,7 +1207,7 @@ KOTRYNA BRIEDYTĖ
 
 Kotryna Briedytė is a co-founder of Radio Vilnius & sometimes daily books.
 
-Image: Onyte and Rat Section. Photos: Mykolas Valantinas
+Onyte (1, 2, 4) and Rat Section (3, 5, 6). Photos: Mykolas Valantinas
 
 Image: Poster for Faith
 
@@ -1465,10 +1465,6 @@ Mix, 2017
 
 8 May 2017.
 
-“It’s an unpredictable, yet expertly pieced together tapestry of deconstruction […]”
-
-John Twells, FACT, 8 May 2017.
-
 Tracklist
 
 1. JGB – Indirect Flights 2
@@ -1669,7 +1665,7 @@ Page: https://gediminaszygus.com/mixes/postmatter/
 ### Consequence
 MPE instrument, 2026
 
-Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently, so that every note can be retuned while it sounds.
+Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently.
 
 Consequence makes no sound of its own. It decides which notes to play and how each one changes while it lasts, and sends that to a synthesiser.
 
