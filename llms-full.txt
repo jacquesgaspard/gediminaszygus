@@ -63,8 +63,6 @@ We started by looking at how much energy it takes to mine bitcoin. What we had i
 
 For the first performance at Palais de Tokyo we chose a photograph of tugboats trying to free the Ever Given, the container ship that got stuck in the Suez Canal. The photograph was taken from the International Space Station.
 
-Four years went by between Paris and Vilnius. I built an instrument for the record and called it airgap, a name borrowed from Holly’s poem Supply Necklace.
-
 Credits (Palais de Tokyo, 21 May 2022)
 - Lighting design: Theresa Baumgartner
 - Costume: Limo Hair
