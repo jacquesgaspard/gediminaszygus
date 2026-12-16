@@ -31,13 +31,15 @@ Performance at Café OTO, London, 19 February 2027, during the Inkling Rooms fes
 
 An air gap is a way of keeping something safe by letting nothing reach it. It holds only as long as nobody crosses it, and somebody always has to.
 
-Four tuned bodies sound by themselves, and they can also be touched. Whatever crosses the gap to touch them, a hand or another sound, isn’t heard itself. It only changes how the bodies ring.
+airgap is a sonic situation made of four low bodies of sound and the space around them. The bodies sound by themselves, and they can also be touched. Whatever crosses the gap to touch them, a hand or another sound, isn’t heard itself. It only changes how the bodies ring.
 
-Each body is a stack of sine waves. The slow pulse comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink. The space keeps the earlier tuning for a while, so a body that has moved is still heard where it was.
+Each body is a stack of sine waves, and together they make a chord. Inside the chord there is a slow pulse. It comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink, and now and then two of them come into tune for a moment. The space keeps the earlier tuning for a while, so a body that has moved is still heard where it was.
 
-I’m making airgap with an instrument I’ve been building.
+I’m making airgap with an instrument of the same name, which I’ve been building. A piece is a set of settings for how the bodies are tuned and how they move, and the same settings give the same piece.
 
-The instrument remembers what I’ve liked and thinks it knows me, or at least my “taste”, whatever that is. It makes a piece for me and waits until I’ve listened to tell me what it thought I’d like. I recompose it by hand.
+Lately I’ve been working to understand prediction. The instrument remembers what I’ve liked and thinks it knows me, or at least my “taste”, whatever that is. The better it gets at guessing, the narrower things become, like an echo chamber. It makes a piece for me and waits until I’ve listened to tell me what it thought I’d like. I recompose it by hand.
+
+You are not interested in the algorithm, but the algorithm is interested in you.
 
 Image: Spectrogram of a study for airgap, 2026
 
@@ -318,15 +320,15 @@ Related work:
 As J.G. Biberkopf
 Record, 2024
 
-I made the nine pieces of The Seed, The Sinkhole, The Flower and The Flare over four years in borrowed rooms, from close-up field recordings, synthesisers and poems. The album is about dissociation, embodiment and grief.
+I made the nine pieces of The Seed, The Sinkhole, The Flower and The Flare over four years, in countless sublets, from close-up field recordings, synthesisers and poems. The album is about dissociation, embodiment and grief.
 
 I associate trance with the feeling of moving at two speeds at once. It’s less about rave and more about this half-conscious, almost religious state, which I know from the Catholic choir singing I grew up around.
 
 ‘Hidden and Exposed’ is about the difference between wanting somebody to know what you want and wanting them to find out, and how long you’d like them to take. Ordinary exchanges have their own eroticism, in how much of yourself you give away and in the pleasure of deciding whether to give away slightly more.
 
-Holly Childs wrote the words for ‘Do You Love It?’ and ‘Future Tripping’, and Elliott Lauren Ryan recites ‘Do You Love It?’. Some of the field recordings are by Yen Chun Lin, who also made the cover, and parts of the music began as my score for Metahaven’s film Chaos Theory. I worked on the album during residencies at 0xSalon in Berlin and Palais de Tokyo in Paris.
+Holly Childs wrote the words for ‘Do You Love It?’ and ‘Future Tripping’, and Elliott Lauren Ryan recites ‘Do You Love It?’. Some of the field recordings are by Yen Chun Lin, who also made the cover, and parts of the music began as my score for Metahaven’s film Chaos Theory. I wanted everything around the album to be made at home too, the cover and the press photos. The artwork was made with lamps and basic art materials. I worked on the album during residencies at 0xSalon in Berlin and Palais de Tokyo in Paris.
 
-For the launch at the ICA in London on 13 March 2024 we played it in the round, on a 360-degree sound system, as a ghost story about secrecy, with Holly Childs, Elliott Lauren Ryan, Yen Chun Lin, Antanas Lučiūnas and Edward Saunders on lights.
+For the launch at the ICA in London on 13 March 2024 we played it in the round, on a 360-degree sound system, as a ghost story about secrecy. Billy Morgan opened the evening with a performative reading.
 
 Selected performances:
 - 29 Mar 2023: Forestlimit, Tokyo
@@ -557,9 +559,9 @@ Page: https://gediminaszygus.com/collab/cliff/
 By Antanas Lučiūnas
 Performance and music, 2022–26
 
-Contemporary Art Centre, Vilnius, and Kaunas. The video for ‘Yearning 2’ was released in July 2026.
+First performed at Mars Returns, curated by Raimundas Malašauskas for the Contemporary Art Centre, Mykolas Žilinskas Art Gallery, Kaunas, 27 August 2022, then at the White Bridge skatepark, Vilnius, 17 September 2022. The video for ‘Yearning 2’ was released in July 2026.
 
-Performances and music with Antanas Lučiūnas since 2022, as Sunrise: Live to Rage Another Day. Quiet Life is Antanas’s alter ego. I made the instrumental for ‘Yearning 2’.
+Performances and music with Antanas Lučiūnas since 2022, as Sunrise: Live to Rage Another Day. It is part of Antanas’s longer research into adolescence and identity through the aesthetics of subcultures. I wrote the instrumentals over the summer of 2022, six pieces played in one sequence, and Antanas sang over them. Quiet Life is Antanas’s alter ego. I made the instrumental for ‘Yearning 2’.
 
 Credits
 - Quiet Life: Antanas Lučiūnas
@@ -1677,11 +1679,15 @@ Page: https://gediminaszygus.com/mixes/postmatter/
 ### Consequence
 MPE instrument, 2026
 
-Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently.
+Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently, so that every note can be retuned while it sounds.
 
 Consequence makes no sound of its own. It decides which notes to play and how each one changes while it lasts, and sends that to a synthesiser.
 
-It keeps track of what it has already played. Notes it used recently become less likely, so the choices narrow as a piece goes on, and a note that keeps coming back wears out, a little softer and flatter each time. With the same settings it plays the same piece, note for note.
+What it has already played bends what it can play next, so every piece is played into the consequences of its own past. It keeps track of what it has already played. Notes it used recently become less likely, so the choices narrow as a piece goes on, and a note that keeps coming back wears out, a little softer and flatter each time. With the same settings it plays the same piece, note for note.
+
+It can play in equal temperament, in just intonation, in the stacked fifths of Pythagorean tuning, or in any tuning I load from a file. During a piece it can move from one of these to another while the notes are still sounding, and they bend along with it. As the tuning moves, the harmony slowly loses its memory of where it was, and it is most itself halfway between two systems. Each note can travel to the new tuning at its own speed, so on the way the chords pass through tunings that belong to no system and only exist while they move.
+
+Every tuning tradition keeps a relation to a place, an instrument and a body, which the twelve-note grid flattens. When a chord moves from one tuning to another while it sounds, you can hear what changes.
 
 In one study two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.
 
@@ -1704,11 +1710,13 @@ Related work:
 ### Doppler Field
 Spatial sound instrument, 2026
 
-Doppler Field is a spatial sampler that shifts pitch by varying the delay between each moving sound source and the listener in real time.
+Doppler Field is a spatial sampler that shifts pitch by varying the delay between each moving sound source and the listener in real time, for headphones, stereo or a ring of up to sixteen speakers.
 
-Each sound is a point moving around a listener. As it comes closer its pitch rises, and as it moves away its pitch falls, as with a passing siren. I can move the sounds by hand, draw their paths, or let them circle, flock or slowly fall into step with one another.
+Each sound is a point moving around a listener. As it comes closer its pitch rises, and as it moves away its pitch falls, as with a passing siren. I can move the sounds by hand, draw their paths, or let them circle, flock or slowly fall into step with one another, as pendulum clocks hung on one wall end up swinging together.
 
 With the same sound in six places at different speeds, one copy can be coming towards you while another is already moving away, so you hear it at two pitches at once.
+
+Left alone, it changes by itself. A slow garden of coupled cycles breathes the whole instrument, so it can tend itself for hours and never repeat. It has its own weather. Wind pushes the sounds, so those upwind go dull and faint and those downwind carry bright, and on a still night distant sounds come closer. A tide made of five slow cycles gathers the sounds and brightens them at high water and scatters them at low water. The cycles never line up the same way twice.
 
 Credits
 - Instrument: Gediminas Žygus
