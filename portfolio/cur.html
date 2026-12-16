@@ -364,9 +364,7 @@ if(preview){
   const panel=el('div'),bar=el('div','bar label');
   panel.id='portraitPanel';
   panel.hidden=true;
-  const back=button('Back to work',()=>nav(current.id));
-  back.id='backBar';
-  bar.append(back,'\u00a0');
+  bar.append('\u00a0');
   panel.append(bar,q('#portrait').closest('figure'));
   q('main').after(panel);
 }
@@ -480,8 +478,7 @@ function displayBio(){
   q('#aboutBtn').setAttribute('aria-pressed',String(show));
   q('#detailBtn').tabIndex=q('#aboutBtn').tabIndex=-1;
   setCurrent(aboutTab,show);
-  q('#backBar').hidden=pageHome;
-  for(const b of q('#works').children)setCurrent(b,!(show&&pageHome)&&b.dataset.work===current.id);
+  for(const b of q('#works').children)setCurrent(b,!show&&b.dataset.work===current.id);
   q('#aboutPhone').setAttribute('aria-pressed',String(show));
   q('#aboutPhone').textContent=show&&!pageHome&&phone.matches?'Back':'About';
   q('#return').textContent=pageHome?'Works':'Back to work';
