@@ -1074,7 +1074,7 @@ Related work:
 
 ## Residencies
 
-Also CTM Radio Lab, Berlin (2016, with Marija Bozinovska Jones, a piece for radio premiered at Berghain), Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016).
+Also Rupert, Vilnius (2018, with Holly Childs), Hybrida AiR, Sweden (2022, with Holly Childs), Muckhart Shed, Scotland (2025–26), and Spatial Sound Institute, Budapest (2016).
 
 ### La Becque
 Principal Program, with Yen Chun Lin
@@ -1140,6 +1140,42 @@ Page: https://gediminaszygus.com/res/monom/
 
 Related work:
 - [The installation, Tunnel](https://gediminaszygus.com/works/tunnel/)
+
+### CTM Radio Lab / Berghain / Deutschlandradio Kultur
+
+With Marija Bozinovska Jones. Residency, 2016
+
+Page: https://gediminaszygus.com/res/ctm/
+
+GAD Technologies, Berghain, Berlin, 2016. Photo by Camille Blake
+
+[GAD Technologies, excerpt](https://gediminaszygus.com/audio/ctm.mp3)
+
+“life flows, time flows, information flows, money flows”
+
+Marija and I developed GAD Technologies during our CTM Radio Lab residency at ZK/U in Berlin. We first performed it at Berghain and later made a radio play for Deutschlandradio Kultur.
+
+In the radio play, turbo-folk slips into gospel recorded in somebody’s living room. There’s the voice of Siri and the sound of Skype ringing.
+
+ZK/U, Berlin, 22 January to 3 February 2016.
+
+Concept: Marija Bozinovska Jones (MBJ Wetware)
+
+Composition and realisation: Marija Bozinovska Jones and Gediminas Žygus (J.G. Biberkopf)
+
+Voice in the radio play: Kathy Alberici
+
+Premiere: Berghain, CTM Festival, 2 February 2016
+
+First broadcast: Deutschlandradio Kultur, 25 March 2016
+
+[ZK/U, Berlin](https://www.zku-berlin.org/de/fellows/212)
+
+[CTM Festival](https://archive2013-2020.ctm-festival.de/festival2016/calendar/2016/02/02/event/tx_cal_phpicalendar/berghain_ii/)
+
+[Deutschlandradio Kultur](https://www.hoerspielundfeature.de/ursendung-ctm-radio-lab-2016-gad-technologies-100.html)
+
+[Photograph by Camille Blake](https://www.instagram.com/ctmfestival/p/CEYyDcHg3SQ/)
 
 ### 0xSalon at Trust
 Trust, Berlin
