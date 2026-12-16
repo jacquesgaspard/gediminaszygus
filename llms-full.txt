@@ -31,7 +31,7 @@ Performance at Café OTO, London, 19 February 2027, during the Inkling Rooms fes
 
 An air gap is a way of keeping something safe by letting nothing reach it. It holds only as long as nobody crosses it, and somebody always has to.
 
-Four tuned bodies sound on their own and can also be touched. Whatever crosses the gap supplies only the touch. Everything heard belongs to the body.
+Four tuned bodies sound by themselves, and they can also be touched. Whatever crosses the gap to touch them, a hand or another sound, isn’t heard itself. It only changes how the bodies ring.
 
 Each body is a stack of sine waves. The slow pulse comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink. The space keeps the earlier tuning for a while, so a body that has moved is still heard where it was.
 
@@ -70,8 +70,6 @@ We started by looking at how much energy it takes to mine bitcoin. What we had i
 For the first performance at Palais de Tokyo we chose a photograph of tugboats trying to free the Ever Given, the container ship that got stuck in the Suez Canal. The photograph was taken from the International Space Station.
 
 Four years went by between Paris and Vilnius. I built an instrument for the record and called it airgap, a name borrowed from Holly’s poem Supply Necklace.
-
-By the time we came back to the text, we had lived through parts of it.
 
 Credits (Palais de Tokyo, 21 May 2022)
 - Lighting design: Theresa Baumgartner
@@ -146,11 +144,9 @@ Installation, 2024–25
 
 Whorl Whirr, Taipei Fine Arts Museum, December 2024 to March 2025.
 
-A film with no image: twelve speakers and a single projection screen, 50 minutes.
+A film without images, for twelve speakers and a single projection screen, 50 minutes.
 
 In a mountainous area, among many caves, there is one that is said to be an entrance to a spiral-shaped tunnel. After endlessly turning left and reaching the centre of this spiral tunnel, one will arrive at Susu, which is connected to the centre of a spiral seashell at the bottom of the dream ocean. Not everyone believes Susu exists.
-
-Immersing in the in-between space brought by poetics, the “Tunnel” delves into the forms of existence of tunnels, seeking the intermediary zones within existing knowledge systems. Tunnels serve as a narrative method, architectural phenomenon, multi-spiritual system, and sensory experience. They connect dream-like environments, regions, dimensions, and realities, alternating the time and space that wander in the unknown, between light and dark.
 
 In this misty zone, parallel stories interweave: two strangers, continuing their past connections, head towards the centre of a spiral tunnel, while a spirit, traversing the ocean of dreams, travels toward the centre of a spiral shell. They incessantly shuttle between tunnels, between different existences, transforming into other bodies and species, weaving legends of mountains and oceans. By listening to the memories flowing within the tunnels, they seek a state of existence akin to the ocean, moving towards the collective unknown.
 
@@ -215,7 +211,7 @@ Site-specific performances about how online platforms shape our sense of reality
 
 Hydrangea is our long-term project, which comes out of literature and sound. The performances have used costume, sculpture, site-specific installation, spatial sound and video.
 
-Each version takes up new ways of telling a story and adds to the language of the ones before. Plotlines mutate and realities fork. Some plots bear the weight of further blooms of stories, while others crash out. It’s a myth about myths.
+Each version takes up new ways of telling a story and adds to the language of the ones before. Plotlines mutate and realities fork. Some plots grow further stories, others crash out.
 
 Selected performances:
 - Feb 2018: Studium Generale, Gerrit Rietveld Academie, Amsterdam
@@ -322,15 +318,15 @@ Related work:
 As J.G. Biberkopf
 Record, 2024
 
-I spent four years making these nine pieces in borrowed rooms, working with field recordings, synthesisers and voices.
+I made the nine pieces of The Seed, The Sinkhole, The Flower and The Flare over four years in borrowed rooms, from close-up field recordings, synthesisers and poems. The album is about dissociation, embodiment and grief.
 
-I associate trance with the feeling of moving at two speeds at once. In ‘Kaleidoscopic Circulation’ the faster the notes come round, the easier it gets to follow a much slower melody through them.
+I associate trance with the feeling of moving at two speeds at once. It’s less about rave and more about this half-conscious, almost religious state, which I know from the Catholic choir singing I grew up around.
 
-‘Hidden and Exposed’ turns on the difference between wanting somebody to know what you want and wanting them to find out, and on how long you’d like them to take.
+‘Hidden and Exposed’ is about the difference between wanting somebody to know what you want and wanting them to find out, and how long you’d like them to take. Ordinary exchanges have their own eroticism, in how much of yourself you give away and in the pleasure of deciding whether to give away slightly more.
 
-Ordinary exchanges have their own eroticism, in how much of yourself you give away and in the pleasure of deciding whether to give away slightly more.
+Holly Childs wrote the words for ‘Do You Love It?’ and ‘Future Tripping’, and Elliott Lauren Ryan recites ‘Do You Love It?’. Some of the field recordings are by Yen Chun Lin, who also made the cover, and parts of the music began as my score for Metahaven’s film Chaos Theory. I worked on the album during residencies at 0xSalon in Berlin and Palais de Tokyo in Paris.
 
-Parts of the album and the performance were made with Holly Childs, Yen Chun Lin and Metahaven, and during residencies at 0xSalon in Berlin and Palais de Tokyo in Paris.
+For the launch at the ICA in London on 13 March 2024 we played it in the round, on a 360-degree sound system, as a ghost story about secrecy, with Holly Childs, Elliott Lauren Ryan, Yen Chun Lin, Antanas Lučiūnas and Edward Saunders on lights.
 
 Selected performances:
 - 29 Mar 2023: Forestlimit, Tokyo
@@ -350,15 +346,13 @@ Record, book, 2016
 
 Released on Knives and Planet Mu, November 2016.
 
-I was getting a lot of pleasure out of making Ecologies II. At the same time I suspected that most of my ambitions, even the ones I hadn’t had yet, were destructive.
+I made Ecologies II partly in Lithuania and partly after travelling in Southeast Asia. It’s about the infrastructures of power and information underneath our cities, and about excess. On a rational level I think human entitlement shouldn’t be infinite, and most of the ambitions I have, or could have, are probably destructive to some extent. In the end, excess is just great comic material.
 
-‘Transfiguration II: Amplification’ follows the desire for speed all the way to the crash. I made the crash sound like a Tibetan long horn. Gradually the pulse comes back inside the note.
+I started to hear the pieces as one record in a friend’s flat high above Vilnius. The windows were huge and it was about forty degrees inside.
 
-I started to hear the pieces as one record in a friend’s flat overlooking Vilnius. The whole city in the middle of a forest. It was about forty degrees inside.
+‘Transfiguration II: Amplification’ follows the desire for speed all the way to the crash. I made the crash sound like a Tibetan long horn. Gradually the pulse comes back inside the note. The two ‘Transfiguration’ pieces also have my take on Philip Glass’s Koyaanisqatsi in them.
 
-“The user’s hand turns the earth, and cultivates it by the entangled macro-narrative of the feed, thus specified by the discourse of the micro-narratives once mined. The object-turn-device begins to look back at the user, no longer needing to be lifted, no longer needing to be commanded. The user and object-turn-device dance together, are mended in familiarity.
-
-[…] Production ceases, but labor continues without limits. Products spill out, the user’s desire to produce overcomes its need to stabilize, loses itself to the pleasure of the process of making.
+“Production ceases, but labor continues without limits. Products spill out, the user’s desire to produce overcomes its need to stabilize, loses itself to the pleasure of the process of making.
 
 The user is obscured by its own viscosity. The user flails in a flood of its own.”
 
@@ -395,11 +389,11 @@ Related work:
 As J.G. Biberkopf
 Record, 2015
 
-I thought of the six pieces on Ecologies as possible environments. Some of them might already exist somewhere. Others might take a while.
+Ecologies came out of a personal struggle with representations and simulations of nature. I was trying to figure out what this weird experience of the landscape was now, and how I experienced it.
 
-I was interested in the oddly romantic version of nature we were making for one another on social media. In Joe Hamilton’s Hyper Geography you could scroll through a single landscape assembled from hundreds of images he’d found online.
+I thought of the six pieces as speculative ecologies, possible environments, and parts of them could become real. A lot came from the romantic ideas some people had about nature, and from the collage of nature in Joe Hamilton’s Hyper Geography, where you could scroll through a single landscape assembled from hundreds of images he’d found online.
 
-I was making a kind of accelerated musique concrète, splicing field recordings with programmed melodies and traces of grime. In ‘Air. Coltan. Carbon. Lithium’ I let a short melody repeat. By the time the water comes in, you know the tune well enough to hear it in the water.
+I was making a kind of accelerated musique concrète, splicing field recordings with programmed melodies and traces of grime.
 
 Selected performances:
 - May 2015: Barbican Centre, London
@@ -433,9 +427,9 @@ Record, 2021
 
 The follow-up to Hydrangea. Part of a series with the performance Gnarled Roots of a Creation Theory and three short films.
 
-Gnarled Roots is about contradiction, and about junctures where many options are open and none is clearly better. Metahaven designed several covers for different platforms, and “Forking” is where the branching of reality comes up most directly. Özbay’s persona, Belief, describes coming to a fork in a road: “Do you choose option A or option B?” This is an echo of the use of the hydrangea, a flower that blooms either blue or pink, depending on the composition of the soil in which it grows, on our titular first album. It’s a symbol of the latent possibilities contained within each scenario and material.
+Gnarled Roots is about contradiction, and about junctures where many options are open and none is clearly better. Metahaven designed several covers for different platforms. In “Forking”, Elif Satanaya Özbay’s persona Belief comes to a fork in a road: “Do you choose option A or option B?” It echoes the hydrangea of our first album, a flower that blooms blue or pink depending on the soil it grows in.
 
-This expansive, interdisciplinary project is defined by its relationship to cinema, as much as by its relationship to music. Psychedelic folk, club-adjacent chamber music, post-classical and sci-fi all bleed into the sonic environments of Gnarled Roots.
+Psychedelic folk, club-adjacent chamber music, post-classical and sci-fi all bleed into the sonic environments of Gnarled Roots.
 
 Adapted from the press text, Subtext Recordings, 2021.
 
@@ -463,7 +457,7 @@ Record, 2020
 
 The album that grew out of the Hydrangea performances, on conspiracy theories and the realities they generate.
 
-Navigating a tangle of digitally induced subjectivities and relationships, Hydrangea sees us amidst a continuously evaporating world in which narratives dissolve, leak, fold in on themselves and loop. We ask: As individuals are siloed online, can rifts in reality ever be reconciled? Is history a form of science fiction? And are narrators ever reliable? The process of creating Hydrangea was defined by the search for a form to bind fiction, poetry, and musical experience. Its narrative is influenced by technical instructions, lectures and whispered conversations, in which slippage and floating focus create new meanings caught between what is spoken and what is heard: “Find the false illusion and make it real, and then you’re stuck with it”.
+Hydrangea moves through a world where narratives dissolve, leak, fold in on themselves and loop. We asked whether rifts in reality can ever be reconciled when people are siloed online, whether history is a form of science fiction, and whether narrators are ever reliable. The narrative draws on technical instructions, lectures and whispered conversations, with meanings caught between what is spoken and what is heard: “Find the false illusion and make it real, and then you’re stuck with it”.
 
 Adapted from the press text, Subtext Recordings, 2020.
 
@@ -495,7 +489,7 @@ In Venice, Mariechen read the marbling on her costume as a script. A pattern in 
 
 We wanted to move between the sounds a body makes before it can speak and the familiar language of a pop song.
 
-We made ‘The Storm’ mostly out of field recordings of wind. Just as it’s about to become a hurricane, the sound cuts.
+We made ‘The Storm’ mostly out of field recordings of wind. ‘Pirates’, ‘How to Know’ and ‘When to Lead’ go back to Mariechen’s band UNMAP, and I reworked them. The newer pieces were more improvised.
 
 Credits
 - Contributions: Alex Stolze, Ronel Doual
@@ -520,7 +514,7 @@ Released on Danse Noire, 2017.
 
 Built from processed recordings of Catholic masses and contemporary performances of pre-medieval music. Aïsha Devi features on ‘The Illusion of Solidity’.
 
-“The Fountain as a theme reflects a spouting and spilling of information, an erotic gushing of imagined aural history. Reflex and memory guide the listener through a semiotic architecture of processed recordings of masses in Catholic churches and contemporary performances of pre-medieval music. A liquidity of structure has an anxious influence and is a closed system approach to form and imagination. When water flows, it fills every space, then spills over to claim more. History is equally abundant and alive. We have never had as much history as we have now. We have never been able to see ourselves as we can now.”
+“The Fountain as a theme reflects a spouting and spilling of information, an erotic gushing of imagined aural history. […] When water flows, it fills every space, then spills over to claim more. History is equally abundant and alive. We have never had as much history as we have now. We have never been able to see ourselves as we can now.”
 
 From the press release by DeForrest Brown Jr., 2017.
 
@@ -588,7 +582,7 @@ STUK, Leuven; The Kitchen and SculptureCenter, New York; Arts Printing House, Vi
 
 A 40-minute performance in the form of a PhD dissertation.
 
-“The tongue bears the memory of the animal, the instinctual, but also is the main tool with which we express our humanness. The chapters of the performance Tongue PhD each investigate a different metaphoric lens of the tongue. The tongue is a bridge between madness and intelligence. The more the tongue sticks out of the mouth, the less socially appropriate it is. In this performance, academic vocabulary slips into a poetic register and animalistic formulas where imaginative creatures gurgle in their environments.”
+“The tongue bears the memory of the animal, the instinctual, but also is the main tool with which we express our humanness. […] The more the tongue sticks out of the mouth, the less socially appropriate it is. In this performance, academic vocabulary slips into a poetic register and animalistic formulas where imaginative creatures gurgle in their environments.”
 
 From the press release.
 
@@ -615,9 +609,9 @@ Exhibition, performance, 2024–25
 
 Edge Out, GASAG Art Prize 2024, Berlinische Galerie, Berlin, 2024–25.
 
-For Stubborn Shadows, a performance that set the exhibition in motion with light, shadow and song, we made the music together.
+Mariechen turned the museum’s entrance hall into an installation laid out like an unfolded map. Human organs recur as imprints in bricks, translucent casts and shadows on the walls. I made the soundtrack and the sound design.
 
-Mariechen turned the museum’s entrance hall into an installation laid out like an unfolded map. Human organs recur as imprints in bricks, translucent casts and shadows on the walls.
+For Stubborn Shadows, a performance in the installation with light, shadows and song, we made the music together.
 
 Selected presentations:
 - 3 May 2025: Stubborn Shadows, with Mariechen Danz, Saleh Yazdani, Gabriela Lesmes Lopez and others
@@ -670,9 +664,9 @@ Performance, 2017
 
 57th Venice Biennale; later versions at Haus der Kunst, Munich, and Centre Pompidou, Paris.
 
-“The many textile layers of the costumes serve as a performance script on which the performers elaborate. Each layer features Brätsch’s “unstable talismanic rendering”, experimental paper-marblings, whose abstract patterns and shapes recall biological or geological processes such as cell-structures and rock formations. Other layers depict fragments of ancient atlases and maps, seemingly historically obsolete depictions of the world.
+“The many textile layers of the costumes serve as a performance script on which the performers elaborate. Each layer features Brätsch’s “unstable talismanic rendering”, experimental paper-marblings, whose abstract patterns and shapes recall biological or geological processes such as cell-structures and rock formations. […]
 
-Danz’ costume in combination with Kwade’s stone globes, which evoke imageries of planetary surfaces, comprises an alternative mapping of forces and structures either too big or too small to see with the bare eye or to comprehend unmediated in any way. The performance explored these embodiments of exterior and interior forces and formations with song and spoken language. In an absurd back-and-forth between micro and macro, between factual and abstract, performance enacts a subjective mapping of the authoritarian gesture of modern sciences aiming for objective representation.”
+Danz’ costume in combination with Kwade’s stone globes, which evoke imageries of planetary surfaces, comprises an alternative mapping of forces and structures either too big or too small to see with the bare eye […]. The performance explored these embodiments of exterior and interior forces and formations with song and spoken language.”
 
 From the press release.
 
@@ -761,7 +755,7 @@ Installation, performance, 2016–18
 
 Centre Pompidou, Paris; 57th Venice Biennale, Viva Arte Viva, 2017; Blind Faith, Haus der Kunst, Munich, 2018.
 
-A reclining figure whose skin changes colour with heat. In Venice it was part of Ore Oral Orientation, Mariechen Danz’s installation in the main exhibition, around the video Knot in Arrow: Ore Oral Orientation.
+Mariechen Danz calls it “a reclining figure whose thermochromic skin changes colour with touch and changes of room temperature”. Where it warms, patterns under the skin come into view. In Venice it lay in Ore Oral Orientation, her installation in the main exhibition, a map unfolding in space around the video Knot in Arrow: Ore Oral Orientation. I made the soundtrack and extra sound design for the installation.
 
 Credits
 - Installation: Mariechen Danz
@@ -817,7 +811,7 @@ IPAF at Dansehallerne, Copenhagen, 19 March 2026.
 
 A solo choreographic performance set to Ennio Morricone’s score for The Thing (1982). I adapted the orchestral score into a non-orchestral version and made the sound design.
 
-The piece asks who gets cast as a threat, and how authoritarian systems have used marginalised groups. The figure shifts between intense states without settling, so the stage becomes a place for the audience’s own projections. Reenactment, riot-arrest photographs and 1980s crime-appeal television feed into it, and audience members may be invited into simple tasks, which they can refuse.
+It is about who gets cast as a threat, and how authoritarian systems have used marginalised groups. Reenactment, riot-arrest photographs and 1980s crime-appeal television feed into it, and audience members may be invited into simple tasks, which they can refuse.
 
 Adapted from the programme text.
 
@@ -862,9 +856,9 @@ A young woman is looking for her stolen phone.
 
 “An uncanny moment occurs when images and videos of another person appear in her cloud-mirrored photo stream using her stolen device.”
 
-From Kani Marouf’s film synopsis.
+“Allegorically set against the backdrop of the ancient understanding of the heaven, once a sphere occupied by saints and gods, the film investigates this dynamic shift of our present times, in which the heavens spiritual importance as a means to introduce oneself to the beyond with one’s most inner desires, is being transformed by modern communication tools into pleas for attention in the public sphere.”
 
-The film places the cloud alongside an older idea of heaven, a place where you could address your most private desires to saints and gods.
+From Kani Marouf’s film synopsis.
 
 Credits
 - Direction: Kani Marouf
@@ -900,7 +894,7 @@ Film, 2022
 
 HD video, sound, 16’30”, 2022. Shown in Ghost Ship, Anastasia Sosunova’s solo exhibition at Arsenal Gallery, Białystok, 2024.
 
-Part autoethnography, part documentary, with interviews and found footage. Coders follows “coding”, a late-Soviet treatment for addiction, now largely discredited and still practised in post-Soviet communities, which treats the body as a machine that can be reprogrammed. Anastasia Sosunova goes through the treatment herself to quit smoking, and the video finds its force in the faith and ritual shared by therapist and patient.
+Coders follows “coding”, a late-Soviet treatment for addiction, now largely discredited and still practised in post-Soviet communities, which treats the body as a machine that can be reprogrammed. Anastasia Sosunova goes through the treatment herself to quit smoking. It mixes autoethnography and documentary, with interviews and found footage.
 
 Adapted from a text by Post Brothers, 2024.
 
@@ -947,9 +941,7 @@ Filming began in 2018 around Šarnelė and Žemaičių Kalvarija in Samogitia, L
 
 Some women in Žemaičių Kalvarija asked to be buried under the paths between the chapels.
 
-A documentary about Samogitia, in western Lithuania, part ethnography and part dream cinema.
-
-It watches the landscape being changed by institutions, by the church and by the people who live there.
+A documentary about Samogitia, in western Lithuania, between ethnography and dream cinema. We film how the landscape is being changed by institutions, by the church and by the people who live there.
 
 Credits
 - Director of photography: Eitvydas Doškus
@@ -1100,8 +1092,6 @@ Residency, 2026
 
 La Tour-de-Peilz, Switzerland, January to March 2026. Open studios on 21 March 2026.
 
-At the open studios the work in progress was a sound installation heard in a series of listening sessions.
-
 In the quietness of winter, some life forms seem to hibernate; in the darkness of the tunnel, they are dreaming. During the residency at La Becque, we continued our work on Tunnel.
 
 The “oceanic unknown” is an intimate feeling within the ocean’s darkness – a space of dissolved bodies and dreams, where sensation is shaped by emotion and feeling rather than by light. Beneath the surface, all life forms are held by the same water, the same vibrations transmitted through the ocean, the same memories of a collective consciousness. By listening to the memories that flow within tunnels, our project engages with darkness, chaotic synchronization, cross-species intimacy, and spectral entities – seeking a state of existence akin to the ocean.
@@ -1109,6 +1099,8 @@ The “oceanic unknown” is an intimate feeling within the ocean’s darkness �
 Sonically, our work explores the relationship between representation and the embodied feeling and memory of hybrid places, environments, regions, dimensions, and realities – the hardly graspable traces of sound, emotion, and understanding carried from a dream into a waking body. As if entering a tunnel, the sound of the previous environment is vacuumed into abstraction, leaving only frequencies felt in the body. As eyes search for recognizable shapes in the darkness and gradually give up grasping, the ears begin to see.
 
 From our residency statement, La Becque, 2026.
+
+At the open studios we showed the work in progress as a sound installation, in a series of listening sessions.
 
 Credits
 - Sound sketches: Gediminas Žygus, La Becque, Switzerland, and Muckhart Shed, Scotland, 2026.
@@ -1165,7 +1157,7 @@ Residency, 2023
 
 Parts of The Seed, The Sinkhole, The Flower and The Flare were made here. I also led the workshop Quantum Listening.
 
-The residency asked how design shapes reality, cognition and power, with a focus on machine learning. We discussed “thinking machine creativity” through Pauline Oliveros.
+The residency was about how design shapes reality, cognition and power, with a focus on machine learning. We talked about “thinking machine creativity” through Pauline Oliveros.
 
 Image via 0xSalon
 
@@ -1243,7 +1235,7 @@ Druskininkai Summer Amphitheatre and around the town, Lithuania, 3 to 6 July 201
 
 We called the festival Newman partly after the Nemunas, the river that runs past the amphitheatre in Druskininkai.
 
-Micachu & the Shapes on Friday, Lucrecia Dalt on Saturday. At midnight on three successive nights, Nguzunguzu, Amnesia Scanner and Dean Blunt.
+Among the artists we invited were Micachu & the Shapes, Lucrecia Dalt, Nguzunguzu, Amnesia Scanner and Dean Blunt.
 
 Newman is a festival in a forest, in a town without a train station. It’s the first but hopefully not the last edition of a music and art event that positions itself at the intersection of the online and the real world. … It’s set in Druskininkai, not far from the borders of Poland and Belarus in a region that relies on its visitors, Lithuanians, Russians, Poles, to sustain a spa resort tourist economy. … The stage is set in the recently renovated Druskininkai Summer Amphitheater, built during the Soviet Union, now host to its post-club performers, British, North American, German, Lithuanian, Finnish, Colombian, etc., for the three-day festival, running July 3 to 6. It’s carried out by volunteers and organized by the Lithuanian founders of the space Panke in Berlin’s Wedding district, and the programming reflects that accordingly. … Scattered across the city but centered on the small stage facing out towards the Nemunas River, Newman’s sound, mostly electronic, resonates off the trees on the other side. A crisscross current runs in the water where, on the last day, drunk and bacchanalian revelers would apparently swim till mid-Monday morning. They close a festival that recognizes the link between humans and technology; exponentially growing and interconnected, inextricable and instrumental in the way we are right now.
 
@@ -1284,7 +1276,7 @@ Unthinkable was an interdisciplinary research platform constructed by a constell
 
 From the platform’s description, 2017.
 
-“There is already a new nomos in formation, co-evolving around us through the accidental megastructure of planetary-scale computation – a supranational historic moment in the process. We do not believe this process is absolutely ineffable, nor lacking in intelligibility. We even say this process is not unthinkable. Yet, as a self-futurizing exercise, recognizing and understanding the unthinkable of nomos, must take itself beyond our contemporary normative conditions, launching from multi-perspectival views: from the liminal spaces of the abstract and the concrete, where identity politics blur with the misrecognized, the misplaced or the proudly ambiguous, to zones free from top-down Corporatocratic domination.”
+“There is already a new nomos in formation, co-evolving around us through the accidental megastructure of planetary-scale computation – a supranational historic moment in the process. […] We even say this process is not unthinkable.”
 
 From the Unthinkable Nomos press release, 2017.
 
@@ -1443,7 +1435,7 @@ Mix, 2026
 
 SWU FM on Rinse FM, 31 May 2026.
 
-A dissolution mix, mostly around sustained tones, presence, and states moving toward stillness.
+A dissolution mix, mostly around sustained tones, presence, and states moving toward still.
 
 Tracklist
 
@@ -1687,9 +1679,11 @@ MPE instrument, 2026
 
 Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently.
 
-In one study two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.
+Consequence makes no sound of its own. It decides which notes to play and how each one changes while it lasts, and sends that to a synthesiser.
 
-If I keep coming back to a note I can wear it out. Each time it’s a little softer, a little flatter. I can start the next piece with the note as I left it.
+It keeps track of what it has already played. Notes it used recently become less likely, so the choices narrow as a piece goes on, and a note that keeps coming back wears out, a little softer and flatter each time. With the same settings it plays the same piece, note for note.
+
+In one study two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.
 
 Credits
 - Instrument and music: Gediminas Žygus
@@ -1712,7 +1706,9 @@ Spatial sound instrument, 2026
 
 Doppler Field is a spatial sampler that shifts pitch by varying the delay between each moving sound source and the listener in real time.
 
-I can put the same sound in six places and give each copy a different speed. One is still coming towards you as another is already moving away. For a moment you hear the same sound at two different pitches.
+Each sound is a point moving around a listener. As it comes closer its pitch rises, and as it moves away its pitch falls, as with a passing siren. I can move the sounds by hand, draw their paths, or let them circle, flock or slowly fall into step with one another.
+
+With the same sound in six places at different speeds, one copy can be coming towards you while another is already moving away, so you hear it at two pitches at once.
 
 Credits
 - Instrument: Gediminas Žygus
