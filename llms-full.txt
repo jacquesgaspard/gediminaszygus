@@ -25,19 +25,19 @@ Website: https://gediminaszygus.com/
 ## Works
 
 ### airgap
-Sound installation, in development, 2026–
+In development, 2026–
 
 Performance at Café OTO, London, 19 February 2027, during the Inkling Rooms festival.
 
 An air gap is a way of keeping something safe by letting nothing reach it. It holds only as long as nobody crosses it, and somebody always has to.
 
-Four tuned bodies sound on their own and can also be touched. Whatever enters supplies only the touch. Everything heard belongs to the body.
+Four tuned bodies sound on their own and can also be touched. Whatever crosses the gap supplies only the touch. Everything heard belongs to the body.
 
 Each body is a stack of sine waves. The slow pulse comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink. The space keeps the earlier tuning for a while, so a body that has moved is still heard where it was.
 
-I’m making airgap as a sound installation and an album, both with an instrument I’ve been building.
+I’m making airgap with an instrument I’ve been building.
 
-It remembers what I’ve liked and thinks it knows me. Or at least my “taste”, whatever that is. It makes a piece for me and waits until I’ve listened to tell me what it thought I’d like. I recompose it by hand.
+The instrument remembers what I’ve liked and thinks it knows me, or at least my “taste”, whatever that is. It makes a piece for me and waits until I’ve listened to tell me what it thought I’d like. I recompose it by hand.
 
 Image: Spectrogram of a study for airgap, 2026
 
@@ -45,7 +45,7 @@ Page: https://gediminaszygus.com/works/airgap/
 
 Related work:
 - [Crypto](https://gediminaszygus.com/works/crypto/)
-- [Consequence](https://gediminaszygus.com/instruments/consequence/)
+- [Instrument, Consequence](https://gediminaszygus.com/instruments/consequence/)
 
 ### Crypto
 With Holly Childs
@@ -65,13 +65,13 @@ How much of the world has to move for it to get to you?
 
 Crypto (Blue Marble) is the fourth movement in Hydrangea, a series Holly and I have been making together. We’re working on a record and new performances.
 
-We started by looking at how much energy it takes to mine bitcoin. What we had in mind was a reckoning between billionaires on the one hand and life itself on the other. We kept coming back to the stories corporations tell about themselves, to their fantasies of empire and the ecological realities that lie at their heart.
+We started by looking at how much energy it takes to mine bitcoin. What we had in mind was a reckoning between billionaires and life itself. We kept coming back to the stories corporations tell about themselves and to their fantasies of empire.
 
 For the first performance at Palais de Tokyo we chose a photograph of tugboats trying to free the Ever Given, the container ship that got stuck in the Suez Canal. The photograph was taken from the International Space Station.
 
-Four years went by between Paris and Vilnius. I built an instrument for the record and borrowed its name from Holly’s poem Supply Necklace.
+Four years went by between Paris and Vilnius. I built an instrument for the record and called it airgap, a name borrowed from Holly’s poem Supply Necklace.
 
-Sometimes by the time we come back to a text, we’ve lived through parts of it.
+By the time we came back to the text, we had lived through parts of it.
 
 “Your face beside my face
 Do you love it
@@ -95,7 +95,7 @@ Related work:
 
 ### Gnarled Roots of a Creation Theory
 With Holly Childs
-Performance, 35 minutes, 2021–22
+Performance, 35 minutes, 2019–22
 
 “Focus on two figures”
 
@@ -103,9 +103,9 @@ We called them Belief and Knowledge. In an early version of the script they’re
 
 Gnarled Roots of a Creation Theory is a performance named for a fabled PhD thesis by an Australian businessman who claimed to be Satoshi Nakamoto, the anonymous inventor of Bitcoin.
 
-Twenty-first century mythology is at the centre of this broad, complex and chaotic piece, with the September 11 attacks in New York as its origin story.
+Twenty-first century mythology is at its centre, with the September 11 attacks in New York as its origin story.
 
-Gnarled Roots explores the mediated experience of 9/11 by looking at the falling towers as a cataclysmic, theatrical mega-event in the ontology of all the stories of the Western world.
+Most people met 9/11 on a screen. In the piece the falling towers are a theatrical mega-event among the stories of the Western world.
 
 Spoken text, choreography, film and electronic music, with Holly Childs and Antanas Lučiūnas on stage. Part of a series with an album (Subtext, 2021) and three short films, Freefall, Hand Axe and ,throw.
 
@@ -155,13 +155,15 @@ Whorl Whirr, Taipei Fine Arts Museum, December 2024 to March 2025.
 
 A film with no image: twelve speakers and a single projection screen, 50 minutes.
 
-Immersing in the in-between space brought by poetics, the “Tunnel” delves into the forms of existence of tunnels, seeking the intermediary zones within existing knowledge systems. Tunnels serve as a narrative method, architectural phenomenon, multi-spiritual system, and sensory experience. They connect dream-like environments, regions, dimensions, and realities, alternating the time and space that wander in the unknown, between light and dark.
-
-In this misty zone, parallel stories interweave: two strangers, continuing their past connections, head towards the center of a spiral tunnel, while a spirit, traversing the ocean of dreams, travels toward the center of a spiral shell. They incessantly shuttle between tunnels, between different existences, transforming into other bodies and species, weaving legends of mountains and oceans. By listening to the memories flowing within the tunnels, they seek a state of existence akin to the ocean, moving towards the collective unknown.
-
 In a mountainous area, among many caves, there is one that is said to be an entrance to a spiral-shaped tunnel. After endlessly turning left and reaching the centre of this spiral tunnel, one will arrive at Susu, which is connected to the centre of a spiral seashell at the bottom of the dream ocean. Not everyone believes Susu exists.
 
-During a 40-hour studio residency at MONOM, together with the sound engineer Shehryar Ahmad, we have produced the spatial sound mix for “Tunnel” as well as adapted the work for the 12-channel sound installation at Taipei Fine Arts Museum.
+Immersing in the in-between space brought by poetics, the “Tunnel” delves into the forms of existence of tunnels, seeking the intermediary zones within existing knowledge systems. Tunnels serve as a narrative method, architectural phenomenon, multi-spiritual system, and sensory experience. They connect dream-like environments, regions, dimensions, and realities, alternating the time and space that wander in the unknown, between light and dark.
+
+In this misty zone, parallel stories interweave: two strangers, continuing their past connections, head towards the centre of a spiral tunnel, while a spirit, traversing the ocean of dreams, travels toward the centre of a spiral shell. They incessantly shuttle between tunnels, between different existences, transforming into other bodies and species, weaving legends of mountains and oceans. By listening to the memories flowing within the tunnels, they seek a state of existence akin to the ocean, moving towards the collective unknown.
+
+From the exhibition text, Whorl Whirr, Taipei Fine Arts Museum, 2024.
+
+We made the spatial mix at MONOM in Berlin with the sound engineer Shehryar Ahmad.
 
 Credits
 - Sound spatialisation: MONOM (4DSOUND), Shehryar Ahmad
@@ -199,7 +201,7 @@ Selected presentations:
 Credits
 - Curator: Vittoria Matarrese
 - Choreography: Antanas Lučiūnas
-- Lighting: Theresa Baumgartner
+- Lighting design: Theresa Baumgartner
 - Costume: Limo Hair
 - Typography: Wei Huang
 - Support: Lithuanian Culture Institute
@@ -218,9 +220,9 @@ Performance series, 2017–22
 
 Site-specific performances about how online platforms shape our sense of reality and how conspiracy theories take hold. In Melbourne and Amsterdam, we staged the work in botanical gardens.
 
-Hydrangea is our long-term creative and research project. Hydrangea is a poetic mode for exploring reality and a carrier for self-transformation, a way of weaving together shared ways of knowing and being. The project is media-agnostic, basing itself on our experience in the fields of literature and sound. The performances have employed costume, sculpture, site-specific installation, spatial sound, performance and video.
+Hydrangea is our long-term project, which comes out of literature and sound. The performances have used costume, sculpture, site-specific installation, spatial sound and video.
 
-Hydrangea is an evolving series of works, with every iteration taking up new methods of story-telling, adding complexity to the language of the previous iterations. In form and poetics it grapples with complex themes that emerge out of Western post-human anthropocenic modes of existence. Exploring the process of narrative fracture as an evolutionary emergence, within Hydrangea, plotlines mutate, and realities fork; some plots bear the weight of further blooms of stories, while others crash out. It’s a myth about myths.
+Each version takes up new ways of telling a story and adds to the language of the ones before. Plotlines mutate and realities fork. Some plots bear the weight of further blooms of stories, while others crash out. It’s a myth about myths.
 
 Selected performances:
 - Feb 2018: Studium Generale, Gerrit Rietveld Academie, Amsterdam
@@ -277,7 +279,7 @@ Installation and performance, 2021–22
 
 In Berlin a few people at a time were invited onto the two islands where the city used to keep its bears.
 
-Urs and Schnute have stayed behind. For a robbery, a vigil, or just to explore.
+Urs and Schnute, two of the bears, have stayed behind. Visitors come for a robbery, a vigil, or just to explore.
 
 “Turn right for broken glass.
 Turn left for dropping soil on the path.
@@ -285,6 +287,8 @@ Move north. Footprints dragging dirt into the hallway.
 Move south. Falling into your own footprint.”
 
 The Double borrows the plot of a Hollywood heist film to follow what has been taken, hidden or erased in European monuments and colonial botanical gardens. In Paris the garden became an abandoned museum.
+
+It began in 2021 as Act Like You’ve Just Blown In From Nowhere, an 11-minute audio piece and text for the exhibition “a plotless horror movie” at Museum Kurhaus Kleve, a former spa house.
 
 Selected presentations:
 - 10 to 12 Sep 2021: Bärenzwinger, Berlin, three evenings in the bricolage programme. Commissioned by Easterndaze, presented by Subtext Recordings
@@ -305,7 +309,7 @@ Sapieha Palace, Vilnius, April 2024. A performance commissioned for the opening 
 
 At Sapieha Palace the plants are drawn on the walls, the birds are carved into the balcony and the clouds are printed on the windows.
 
-For the opening of the palace we gave four listening sessions. In the piece, sound begins to come from these landscapes and from the dust of the building itself.
+In the piece, sound begins to come from these landscapes and from the dust of the building itself.
 
 “You saw a falling star.
 I saw it through your eyes.”
@@ -328,11 +332,11 @@ I spent four years making these nine pieces in borrowed rooms, working with fiel
 
 I associate trance with the feeling of moving at two speeds at once. In ‘Kaleidoscopic Circulation’ the faster the notes come round, the easier it gets to follow a much slower melody through them.
 
-With ‘Hidden and Exposed’ I kept thinking about the difference between wanting somebody to know what you want and wanting them to find out. And then there’s the question of how long you’d like them to take.
+‘Hidden and Exposed’ turns on the difference between wanting somebody to know what you want and wanting them to find out, and on how long you’d like them to take.
 
-I was interested in the eroticism of ordinary exchanges. How much of yourself you give away, and the pleasure of deciding whether to give away slightly more.
+Ordinary exchanges have their own eroticism, in how much of yourself you give away and in the pleasure of deciding whether to give away slightly more.
 
-Elements of the album and performance were produced as part of collaborative work with Holly Childs, Yen Chun Lin and Metahaven, as well as during residencies at 0xSalon (Berlin) and Palais de Tokyo (Paris).
+Parts of the album and the performance were made with Holly Childs, Yen Chun Lin and Metahaven, and during residencies at 0xSalon in Berlin and Palais de Tokyo in Paris.
 
 Selected performances:
 - 29 Mar 2023: Forestlimit, Tokyo
@@ -350,9 +354,11 @@ Page: https://gediminaszygus.com/records/seed/
 As J.G. Biberkopf
 Record, book, 2016
 
-I was getting a lot of pleasure out of making Ecologies II. At the same time I had this suspicion that most of my ambitions, even the ones I hadn’t had yet, were probably destructive to some extent.
+Released on Knives and Planet Mu, November 2016.
 
-In ‘Transfiguration II: Amplification’ I wanted to follow the desire for speed all the way to the crash. I made the crash sound like a Tibetan long horn. Gradually the pulse comes back inside the note.
+I was getting a lot of pleasure out of making Ecologies II. At the same time I suspected that most of my ambitions, even the ones I hadn’t had yet, were destructive.
+
+‘Transfiguration II: Amplification’ follows the desire for speed all the way to the crash. I made the crash sound like a Tibetan long horn. Gradually the pulse comes back inside the note.
 
 The lead voice in ‘Wetware’ comes from a Lithuanian folk song. Several other songs are playing underneath it, almost unrecognisable.
 
@@ -367,7 +373,6 @@ The user is obscured by its own viscosity. The user flails in a flood of its own
 DeForrest Brown Jr., “Mechanics of Overflow, Ushered Across a Feed”, in Ecologies II: Ecosystems of Excess (2016).
 
 Selected performances:
-- Nov 2016: Released on Knives and Planet Mu
 - Dec 2016: Novas Frequências, Rio de Janeiro
 - Jan 2017: Norient Festival, Lausanne, Bern and St Gallen
 - Jan 2017: Progress Bar, Amsterdam
@@ -404,8 +409,6 @@ I was interested in the oddly romantic version of nature we were making for one 
 
 I was making a kind of accelerated musique concrète, splicing field recordings with programmed melodies and traces of grime. In ‘Air. Coltan. Carbon. Lithium’ I let a short melody repeat. By the time the water comes in, you know the tune well enough to hear it in the water.
 
-Sometimes it’s difficult to tell whether you’re hearing a recording of a place or whether the place is an effect of the recording.
-
 Selected performances:
 - May 2015: Barbican Centre, London
 - May 2015: Oval Space, London
@@ -439,16 +442,16 @@ Related work:
 Holly Childs & Gediminas Žygus
 Record, 2021
 
-Twenty-first century mythology, with the September 11 attacks as its origin story. The follow-up to Hydrangea.
+The follow-up to Hydrangea. Part of a series with the performance Gnarled Roots of a Creation Theory and three short films.
 
-Gnarled Roots explores contradiction, and junctures at which manifold options are presented, but where no clearly preferable path exists. Ongoing collaborators Metahaven have designed assorted album covers for multiple platforms, while the composite branching of reality is notably explored on “Forking”. Özbay’s persona, Belief, describes coming to a fork in a road: “Do you choose option A or option B?” This is an echo of the use of the hydrangea, a flower that blooms either blue or pink, depending on the composition of the soil in which it grows, on our titular first album. It’s a symbol of the latent possibilities contained within each scenario and material.
+Gnarled Roots is about contradiction, and about junctures where many options are open and none is clearly better. Metahaven designed several covers for different platforms, and “Forking” is where the branching of reality comes up most directly. Özbay’s persona, Belief, describes coming to a fork in a road: “Do you choose option A or option B?” This is an echo of the use of the hydrangea, a flower that blooms either blue or pink, depending on the composition of the soil in which it grows, on our titular first album. It’s a symbol of the latent possibilities contained within each scenario and material.
 
 This expansive, interdisciplinary project is defined by its relationship to cinema, as much as by its relationship to music. Psychedelic folk, club-adjacent chamber music, post-classical and sci-fi all bleed into the sonic environments of Gnarled Roots.
 
-From the press text, Subtext Recordings, 2021.
+Adapted from the press text, Subtext Recordings, 2021.
 
 Credits
-- Vocals: Elif Satanaya Özbay, Marijn Degenaar, Mark Prendergast, Stephanie Overs
+- Voices: Elif Satanaya Özbay, Marijn Degenaar, Mark Prendergast, Stephanie Overs
 - Artwork: Metahaven
 - Mix: James Ginzburg, Gediminas Žygus
 - Mastering: James Ginzburg
@@ -462,7 +465,7 @@ Page: https://gediminaszygus.com/records/gnarledrec/
 Related work:
 - [The performance, Gnarled Roots of a Creation Theory →](https://gediminaszygus.com/works/gnarled/)
 - [Video, Freefall](https://gediminaszygus.com/video/freefall/)
-- [From the performance series, ,throw](https://gediminaszygus.com/video/throw/)
+- [Video, ,throw](https://gediminaszygus.com/video/throw/)
 - [Video, Hand Axe](https://gediminaszygus.com/video/handaxe/)
 
 ### Hydrangea
@@ -471,9 +474,9 @@ Record, 2020
 
 The album that grew out of the Hydrangea performances, on conspiracy theories and the realities they generate.
 
-Navigating a tangle of digitally induced subjectivities and relationships, Hydrangea sees us amidst a continuously evaporating world in which narratives dissolve, leak, fold in on themselves and loop. We ask: As individuals are siloed online, can rifts in reality ever be reconciled? Is history a form of science fiction? And are narrators ever reliable? The process of creating Hydrangea was defined by the search for a form to bind fiction, poetry, and musical experience. Its narrative is influenced by technical instructions, lectures and whispered conversations, in which slippage and floating focus creates new meanings caught between what is spoken and what is heard: “Find the false illusion and make it real, and then you’re stuck with it”.
+Navigating a tangle of digitally induced subjectivities and relationships, Hydrangea sees us amidst a continuously evaporating world in which narratives dissolve, leak, fold in on themselves and loop. We ask: As individuals are siloed online, can rifts in reality ever be reconciled? Is history a form of science fiction? And are narrators ever reliable? The process of creating Hydrangea was defined by the search for a form to bind fiction, poetry, and musical experience. Its narrative is influenced by technical instructions, lectures and whispered conversations, in which slippage and floating focus create new meanings caught between what is spoken and what is heard: “Find the false illusion and make it real, and then you’re stuck with it”.
 
-From the press text, Subtext Recordings, 2020.
+Adapted from the press text, Subtext Recordings, 2020.
 
 Credits
 - Artwork: Metahaven
@@ -524,14 +527,15 @@ Related work:
 As J.G. Biberkopf
 Record, 2017
 
-Built from processed recordings of Catholic masses and contemporary performances of pre-medieval music. Aïsha Devi features on “The Illusion of Solidity”.
+Released on Danse Noire, 2017.
+
+Built from processed recordings of Catholic masses and contemporary performances of pre-medieval music. Aïsha Devi features on ‘The Illusion of Solidity’.
 
 “The Fountain as a theme reflects a spouting and spilling of information, an erotic gushing of imagined aural history. Reflex and memory guide the listener through a semiotic architecture of processed recordings of masses in Catholic churches and contemporary performances of pre-medieval music. A liquidity of structure has an anxious influence and is a closed system approach to form and imagination. When water flows, it fills every space, then spills over to claim more. History is equally abundant and alive. We have never had as much history as we have now. We have never been able to see ourselves as we can now.”
 
-DeForrest Brown Jr., from the press release.
+From the press release by DeForrest Brown Jr., 2017.
 
 Selected performances:
-- 2017: Released on Danse Noire
 - Dec 2017: HEAD, Geneva
 - Nov 2018: Obsidian, Melbourne
 - Sep 2019: Florence
@@ -550,7 +554,7 @@ Performance, 2024
 
 Arts House, North Melbourne Town Hall, Naarm/Melbourne, 13 to 17 November 2024. World premiere, 50 minutes.
 
-Angela Goh and Holly Childs trace the cliffhanger back to One Thousand and One Nights, where Scheherazade stays alive by leaving each night’s story unfinished. The work also takes the word literally, working with indoor climbing holds. Goats find footholds on rock where people need ropes.
+Angela Goh and Holly Childs trace the cliffhanger back to One Thousand and One Nights, where Scheherazade stays alive by leaving each night’s story unfinished. They also take the word literally and work with indoor climbing holds. I composed the music.
 
 Is there a way off the metaphorical cliff through understanding the environment and attributes of the cliff itself?
 [Cliffhanger, Arts House programme](https://www.artshouse.com.au/events/cliffhanger/)
@@ -559,7 +563,7 @@ Credits
 - Co-creators: Holly Childs and Angela Goh
 - Performer: Angela Goh
 - Composer: Gediminas Žygus
-- Costume design: Verity Mackey
+- Costume: Verity Mackey
 - Understudy: Gemma Sattler
 
 Photo: Gregory Lorenzutti
@@ -570,20 +574,20 @@ Page: https://gediminaszygus.com/collab/cliff/
 By Antanas Lučiūnas
 Performance and music, 2022–26
 
-Contemporary Art Centre, Vilnius, and Kaunas. The video for Yearning 2 was released in July 2026.
+Contemporary Art Centre, Vilnius, and Kaunas. The video for ‘Yearning 2’ was released in July 2026.
 
 Performances and music with Antanas Lučiūnas since 2022, as Sunrise: Live to Rage Another Day. Quiet Life is Antanas’s alter ego. I made the instrumental for ‘Yearning 2’.
 
 Credits
 - Quiet Life: Antanas Lučiūnas
-- Instrumental for Yearning 2: Gediminas Žygus
+- Instrumental for ‘Yearning 2’: Gediminas Žygus
 - Video direction: Jacqueline de Gorter
 
-Image: Still from Yearning 2, directed by Jacqueline de Gorter. Guitar and mix by Virgile Guillaud, mastering by Lorenzo Targhetta. Released on Snake City.
+Image: Still from ‘Yearning 2’, directed by Jacqueline de Gorter. Guitar and mix by Virgile Guillaud, mastering by Lorenzo Targhetta. Released on Snake City.
 
 Photos: Mykolas Valantinas
 
-- [Watch Yearning 2 on YouTube ↗](https://youtu.be/Ok_Hkl9BC3U)
+- [Watch ‘Yearning 2’ on YouTube ↗](https://youtu.be/Ok_Hkl9BC3U)
 
 Page: https://gediminaszygus.com/collab/sunrise/
 
@@ -593,7 +597,7 @@ Theatre performance, 2015–17
 
 STUK, Leuven; The Kitchen and SculptureCenter, New York; Arts Printing House, Vilnius; Veem House for Performance, Amsterdam.
 
-A 40-minute performance in the form of a PhD dissertation, between physical theatre, academic reverie, dance and Butoh.
+A 40-minute performance in the form of a PhD dissertation.
 
 “The tongue bears the memory of the animal, the instinctual, but also is the main tool with which we express our humanness. The chapters of the performance Tongue PhD each investigate a different metaphoric lens of the tongue. The tongue is a bridge between madness and intelligence. The more the tongue sticks out of the mouth, the less socially appropriate it is. In this performance, academic vocabulary slips into a poetic register and animalistic formulas where imaginative creatures gurgle in their environments.”
 
@@ -624,7 +628,7 @@ Edge Out, GASAG Art Prize 2024, Berlinische Galerie, Berlin, 2024–25.
 
 For Stubborn Shadows, a performance that set the exhibition in motion with light, shadow and song, we made the music together.
 
-Danz turned the museum’s entrance hall into an installation laid out like an unfolded map. Human organs recur as imprints in bricks, translucent casts and shadows on the walls.
+Mariechen turned the museum’s entrance hall into an installation laid out like an unfolded map. Human organs recur as imprints in bricks, translucent casts and shadows on the walls.
 
 Selected presentations:
 - 3 May 2025: Stubborn Shadows, with Mariechen Danz, Saleh Yazdani, Gabriela Lesmes Lopez and others
@@ -646,13 +650,13 @@ Sound installation, performance and overnight event, 2022–25
 
 ICA Theatre, London, 27 November to 4 December 2022; Norberg Festival, Sweden, 2025.
 
-Yen Chun Lin’s artist-led research project filled the ICA Theatre for a week with a new sculptural sound installation, a sound performance and an overnight event. Through light, darkness, music and sound it looks at falling, in sleep, in love and in physics.
+Yen Chun Lin’s artist-led research project filled the ICA Theatre for eight days with a new sculptural sound installation, a sound performance and an overnight event. Through light, darkness, music and sound it looks at falling, in sleep, in love and in physics.
 
-Adapted from the ICA programme.
+Adapted from the ICA programme, 2022.
 
 Selected presentations:
 - 27 Nov 2022: Absence here, live sound performance by Lou Drago and Yen Chun Lin
-- 29 Nov to 1 Dec 2022: The installation open, 2 to 8 pm
+- 29 Nov to 1 Dec 2022: The installation, open 2 to 8 pm
 - 3 to 4 Dec 2022: Drift(in)between, an overnight event, 10 pm to 6 am
 - 2025: Norberg Festival, Sweden
 
@@ -705,11 +709,11 @@ Sonic Acts, Amsterdam; MUTEK, Montreal and Buenos Aires; Transmediale, Haus der 
 
 “The voice interface investigates degrees of sensoriality by mimicking Jones’ voice as it articulates fragments of factual, statistical, and algorithmic content.”
 
-The title comes from a word shared by anatomy and architecture. In Fascia, Jones looks at how feelings are measured, turned into data and put to use.
+Marija Bozinovska Jones on Fascia, Transmediale.
+
+The title comes from a word shared by anatomy and architecture. Fascia is about how feelings are measured, turned into data and put to use.
 
 A 30-minute performance with video and lasers. Mimi Chu wrote about On Selfhood in frieze, issue 206, 2019.
-
-Marija Bozinovska Jones on Fascia, Transmediale.
 
 Credits
 - Concept, video: Marija Bozinovska Jones
@@ -793,7 +797,7 @@ Single-channel video, colour, sound, 25’30”, with a hand-made carpet, 600 ×
 
 On the outskirts of Amsterdam, X and Y/Z speak to one another in English, French, Basque and Hungarian.
 
-a 25-minute film and installation at the intersection of contemporary art, cinema, poetry, and graphic design, about what remains unquantifiable in a parent-child relationship.
+[…] a 25-minute film and installation at the intersection of contemporary art, cinema, poetry, and graphic design, about what remains unquantifiable in a parent-child relationship.
 [Metahaven, Chaos Theory](https://vimeo.com/1144093983)
 
 As swans swim backwards, raindrops leave transient circles in puddles on their way back to the sky.
@@ -822,7 +826,11 @@ Performance, 2026
 
 IPAF at Dansehallerne, Copenhagen, 19 March 2026.
 
-A solo choreographic performance set to Ennio Morricone’s score for The Thing (1982). Eve Stainton looks at who gets cast as a threat, and at how marginalised groups have been used by systems of oppression and authoritarianism. The figure shifts between intense states without settling, so the stage becomes a place for the audience’s own projections. Reenactment, riot-arrest photographs and 1980s crime-appeal television feed into it, and audience members may be invited into simple tasks, which they can refuse.
+A solo choreographic performance set to Ennio Morricone’s score for The Thing (1982). I adapted the orchestral score into a non-orchestral version and made the sound design.
+
+The piece asks who gets cast as a threat, and how authoritarian systems have used marginalised groups. The figure shifts between intense states without settling, so the stage becomes a place for the audience’s own projections. Reenactment, riot-arrest photographs and 1980s crime-appeal television feed into it, and audience members may be invited into simple tasks, which they can refuse.
+
+Adapted from the programme text.
 
 Credits
 - Choreography and performance: Eve Stainton
@@ -847,7 +855,7 @@ Fashion show, 2020
 
 Château de Chenonceau, Loire Valley, December 2020. 2020/21 Métiers d’art show.
 
-Virginie Viard’s 2020/21 Métiers d’art collection, presented as a film during the pandemic, at the Château de Chenonceau, a castle built and lived in by women, Diane de Poitiers and Catherine de’ Medici among them. Kristen Stewart was the one guest.
+Virginie Viard’s collection was presented as a film during the pandemic, at the Château de Chenonceau, a castle built and lived in by women, Diane de Poitiers and Catherine de’ Medici among them. Kristen Stewart was the one guest.
 
 Credits
 - Collection: Virginie Viard for CHANEL
@@ -859,15 +867,15 @@ Page: https://gediminaszygus.com/comm/chanel/
 
 ### Not your Phone
 Dir. Kani Marouf
-Film, in progress, 2026
+Film, in development, 2026
 
 A young woman is looking for her stolen phone.
 
 “An uncanny moment occurs when images and videos of another person appear in her cloud-mirrored photo stream using her stolen device.”
 
-The film places the cloud alongside an older idea of heaven, a place where you could address your most private desires to saints and gods.
+From Kani Marouf’s film synopsis.
 
-Kani Marouf, from the film synopsis.
+The film places the cloud alongside an older idea of heaven, a place where you could address your most private desires to saints and gods.
 
 Credits
 - Direction: Kani Marouf
@@ -905,7 +913,7 @@ HD video, sound, 16’30”, 2022. Shown in Ghost Ship, Anastasia Sosunova’s s
 
 Part autoethnography, part documentary, with interviews and found footage. Coders follows “coding”, a late-Soviet treatment for addiction, now largely discredited and still practised in post-Soviet communities, which treats the body as a machine that can be reprogrammed. Anastasia Sosunova goes through the treatment herself to quit smoking, and the video finds its force in the faith and ritual shared by therapist and patient.
 
-Adapted from a text by Post Brothers.
+Adapted from a text by Post Brothers, 2024.
 
 Credits
 - Video: Anastasia Sosunova
@@ -925,7 +933,7 @@ Auto Italia, London, 3 June to 24 July 2016.
 
 In the weeks before the Brexit referendum, the Research Center for Proxy Politics rebuilt the City of London at Auto Italia in the form of “six spectral bells”.
 
-Adapted from the Research Center for Proxy Politics exhibition text.
+Adapted from the Research Center for Proxy Politics exhibition text, 2016.
 
 Credits
 - Installation: Research Center for Proxy Politics
@@ -944,15 +952,15 @@ Page: https://gediminaszygus.com/comm/hailweed/
 
 ### Visions
 Dir. Milda Januševičiūtė and Gediminas Žygus
-Documentary, In development
+Documentary, in development
 
 Filming began in 2018 around Šarnelė and Žemaičių Kalvarija in Samogitia, Lithuania.
 
 Some women in Žemaičių Kalvarija asked to be buried under the paths between the chapels.
 
-A documentary about Samogitia, in western Lithuania, between ethnography and dream cinema: its myths, its landscape and the politics that shape it.
+A documentary about Samogitia, in western Lithuania, part ethnography and part dream cinema.
 
-Through engaging with the present tension existing within the community, it explores the transformation of the landscape by multiple agencies: institutional, religious and individual.
+It watches the landscape being changed by institutions, by the church and by the people who live there.
 
 Credits
 - Director of photography: Eitvydas Doškus
@@ -994,7 +1002,7 @@ Credits
 - Video: Marijn Degenaar and Nicola Baratto
 - Voices: Danae Io, Marijn Degenaar
 - Performers: Naya Ferentinou, Marijn Degenaar, Yannis Iasonidis
-- Costumes: Serapis Maritime
+- Costume: Serapis Maritime
 - Jewellery: Sankto Leono
 - Production: Viktor Gogas
 - Mix and master: James Ginzburg
@@ -1133,7 +1141,7 @@ Residency, 2025
 
 Rupert, Vilnius, August 2025. Presented at Articulations 9, Draugų vardai, Vilnius, 21 August 2025.
 
-A research residency with Yen Chun Lin at Rupert in Vilnius, at the start of a new body of work together. On 21 August we previewed it at Articulations 9, Rupert’s evening for its residents, which we shared with Nazanin Noori, and talked through the research with JL Murtaugh, Rupert’s curator of residencies and public programmes. The residency was part of Rupert’s work in the ULYSSES Platform, which supports long-term collaborations.
+A research residency at the start of a new body of work together, on darkness, the oceanic feeling and the Kuramoto model, in which separate rhythms fall into step. On 21 August we previewed it at Articulations 9, Rupert’s evening for its residents, which we shared with Nazanin Noori. We talked through the research with JL Murtaugh, Rupert’s curator of residencies and public programmes. The residency was part of the ULYSSES Platform.
 
 Image: Articulations 9, Draugų vardai, Vilnius, 21 August 2025. Photos: Andrej Vasilenko, courtesy of Rupert
 
@@ -1168,7 +1176,7 @@ Residency, 2023
 
 Parts of The Seed, The Sinkhole, The Flower and The Flare were made here. I also led the workshop Quantum Listening.
 
-The residency looked at design as a lens on how it shapes reality, cognition and power, focused on machine learning creativity and self-definition, with a discussion of “thinking machine creativity” through Pauline Oliveros.
+The residency asked how design shapes reality, cognition and power, with a focus on machine learning. We discussed “thinking machine creativity” through Pauline Oliveros.
 
 Image via 0xSalon
 
@@ -1214,7 +1222,7 @@ Annex 2 to Order No. V-1 of 27 November 2026
 
 GEDIMINAS ŽYGUS & HOLLY CHILDS
 
-Gediminas Žygus (fka J. G. Biberkopf) is a Lithuanian artist working across music, performance, film and installation. Their practice explores narrative design and the visceral, working at the edge where systems dissolve into sensation. Their work has been presented internationally at venues and institutions including the Venice Biennale, Berlin Atonal, Palais de Tokyo, ICA London, Unsound and Taipei Fine Arts Museum, among others.
+Gediminas Žygus (fka J.G. Biberkopf) is a Lithuanian artist working across music, performance, film and installation. Their practice explores narrative design and the visceral, working at the edge where systems dissolve into sensation. Their work has been presented internationally at venues and institutions including the Venice Biennale, Berlin Atonal, Palais de Tokyo, ICA London, Unsound and Taipei Fine Arts Museum, among others.
 
 Holly Childs is a writer and artist based in Naarm Melbourne. Their work across fiction, poetry, and performance focuses on the shifting mechanisms of storytelling in an era in which matter is being reshaped, recontextualised, and rewritten by near-constant emergent crises, trends, and technologies.
 
@@ -1285,9 +1293,11 @@ A research platform, interview and event series and symposium on the Baltics and
 
 Unthinkable was an interdisciplinary research platform constructed by a constellation of artists, curators, editors, thinkers and theorists interested in the problematics of the Baltics, Eastern Europe. By engaging in the critique and expansion of accelerationist and post-colonial theory, the aim was to think, unthink, re-narrativize and speculate on the region. Mobilizing perspectives from inside and outside the region in non-institutional contexts, it proposed to advance discussions within the discourse through public interventions, events, workshops, reading rooms.
 
+From the platform’s own description, 2017.
+
 “There is already a new nomos in formation, co-evolving around us through the accidental megastructure of planetary-scale computation – a supranational historic moment in the process. We do not believe this process is absolutely ineffable, nor lacking in intelligibility. We even say this process is not unthinkable. Yet, as a self-futurizing exercise, recognizing and understanding the unthinkable of nomos, must take itself beyond our contemporary normative conditions, launching from multi-perspectival views: from the liminal spaces of the abstract and the concrete, where identity politics blur with the misrecognized, the misplaced or the proudly ambiguous, to zones free from top-down Corporatocratic domination.”
 
-Second paragraph from the Unthinkable Nomos press release.
+From the Unthinkable Nomos press release, 2017.
 
 Credits
 - Curatorial team: Katrina Burch, Monika Janulevičiūtė, Donatas Tubutis, Gediminas Žygus
@@ -1302,8 +1312,6 @@ A&R, assistant
 Label, 2021–24
 
 Berlin.
-
-I did A&R and assistant work for the label.
 
 - [Multiverse Music ↗](https://multiverse-music.com/)
 - [Subtext Recordings ↗](https://www.subtextrecordings.net/)
@@ -1350,7 +1358,7 @@ NTS Radio, 1 March 2022.
 
 In this mix we are sharing music from some of our favourite films – Fallen Angels (1995), Made in Hong Kong (1997), Suspiria (1977), Krzysztof Kieślowski’s Three Colours trilogy, Touki Bouki (1973) – our favourite film composers (Tōru Takemitsu and Zbigniew Preisner), as well as thinking about poetry in movies and art films.
 
-We played compositions by Fatima al Qadiri, Gabber Eleganza, Blood Orange that feel like they belong in movies, and monologues from films and art movies, Ryan Trecartin’s What’s the Love Making Babies For (2003), Paul Éluard’s poem “Liberty” from Maps to The Stars, and an excerpt from Cecilia’s diary in The Virgin Suicides (1999).
+We played compositions by Fatima Al Qadiri, Gabber Eleganza, Blood Orange that feel like they belong in movies, and monologues from films and art movies, Ryan Trecartin’s What’s the Love Making Babies For (2003), Paul Éluard’s poem “Liberty” from Maps to the Stars, and an excerpt from Cecilia’s diary in The Virgin Suicides (1999).
 
 Tracklist for our guest mix
 
@@ -1358,19 +1366,19 @@ Tracklist for our guest mix
 2. Fatima Al Qadiri – Zandaq
 3. Ludwig Göransson – Sator
 4. Else – Paris
-5. Ryan Trecartin – What’s The Love Making Babies For (Excerpt)
-6. Zbigniew Preisner – Concerto en mi mineur: Instrumentation Contemporaire No.3
-7. Zbigniew Preisner – Van de Budenmayer Concerto en mi mineur version de 1798
+5. Ryan Trecartin – What’s the Love Making Babies For (Excerpt)
+6. Zbigniew Preisner – Concerto en mi mineur: Instrumentation Contemporaine No.3
+7. Zbigniew Preisner – Van den Budenmayer Concerto en mi mineur version de 1798
 8. Hildur Guðnadóttir – Hiding in The Fridge
 9. Frankie Chan & Roel A. Garcia – The Killer’s Death
 10. Rachel Rose – A Minute Ago (Excerpt)
-11. Billy J. Bultheel – Interlude
+11. Billy Bultheel – Interlude
 12. Eduard Artemyev – The Earth (Solaris)
 13. Eileen Myles – Dissolution
 14. Tōru Takemitsu – Banished Orin
 15. Tōru Takemitsu – Empire of Passion
 16. Frankie Chan & Roel A. Garcia – Killer’s Elegy #2
-17. David Cronenberg – Maps To The Stars (Excerpt)
+17. David Cronenberg – Maps to the Stars (Excerpt)
 18. Ralph Vaughan Williams – Hymn Tune Prelude on Song 13
 19. Gabber Eleganza – Total Football
 20. Blood Orange – Jewelry
@@ -1404,29 +1412,29 @@ Tracklist
 
 1. Cole Peters – Vegas Room
 2. Klein – DJ Drop
-3. Élliane Radigue – Koume
+3. Éliane Radigue – Koume
 4. Pasibutbut by Bunun Elders (祈禱小米豐收歌(八部合音) 布農耆老於原聲國際學院成立大會)
 5. Manuka Honey – Industrial Princess
-6. Koichi Shimizu & Arkitchalerm Kalayanamitr – Sharjah and Jave (Dilbar/Morse Beat/Ablaze)
+6. Koichi Shimizu & Akritchalerm Kalayanamitr – Sharjah and Java (Dilbar/Morse Beat/Ablaze)
 7. Lisa Lerkenfeldt – Shell of a City
 8. Uwalmassa – Tilik
 9. Laura Cannell – For The Raven
 10. Tomoko Hojo, Rahel Kraft – The Lowest Level of the Ocean
 11. Pan Daijing – Let 七月
-12. Patrick Shiroshi – Open Wide, O Earth
+12. Patrick Shiroishi – Open Wide, O Earth
 13. Graham Lambkin – Corpsicus
 14. Billy Bultheel – Game Theory - Game Cycle
 15. Valentina Goncharova – Vigor
 16. John Luther Adams, Glenn Kochte – Ilimaq: Under The Ice
 17. France Jobin – Superposition I
 18. Klein – Big Dreams Inc
-19. Fatima al Qadiri – Diario
-20. Toshi Tsuchitori – Ishiura (Abriged)
+19. Fatima Al Qadiri – Diario
+20. Toshi Tsuchitori – Ishiura (Abridged)
 21. Mary Jane Leach – Trio for Duo
 22. Alistair Fraser – Haewai
 23. Rob Thorne – II. Gateway
 24. Carmen Villain – Multicolor
-25. Else Maria Pade – Illustrationer: Himmelrummet
+25. Else Marie Pade – Illustrationer: Himmelrummet
 26. Puce Mary – To Possess Is To Be in Control
 27. Martyna Basta – Back and Forth
 
@@ -1438,7 +1446,7 @@ Image: Artwork for the mix, via O Fluxo
 Page: https://gediminaszygus.com/mixes/ofluxo/
 
 Related work:
-- [Listen next, Tunnel](https://gediminaszygus.com/works/tunnel/)
+- [The installation, Tunnel](https://gediminaszygus.com/works/tunnel/)
 
 ### Mix for Sophia Loizou’s show
 Guest on Sophia Loizou’s show
@@ -1446,7 +1454,7 @@ Mix, 2026
 
 SWU FM on Rinse FM, 31 May 2026.
 
-A dissolution mix, mostly around sustained tones, presence, and states moving toward still.
+A dissolution mix, mostly around sustained tones, presence, and states moving toward stillness.
 
 Tracklist
 
@@ -1480,7 +1488,7 @@ Photo via Rinse FM
 Page: https://gediminaszygus.com/mixes/rinse/
 
 Related work:
-- [Listen next, airgap](https://gediminaszygus.com/works/airgap/)
+- [airgap](https://gediminaszygus.com/works/airgap/)
 
 ### FACT mix 600
 As J.G. Biberkopf, for FACT
@@ -1493,15 +1501,15 @@ Hysteria in a non-linear space
 Tracklist
 
 1. JGB – Indirect Flights 2
-2. Steve Moore – Aldebran Exchange
+2. Steve Moore – Aldebaran Exchange
 3. Helena Gough – Ossel Hitch
-4. Ksiezyc – Chod
+4. Księżyc – Chod
 5. Ssaliva – Amo
 6. Peter Van Riper – Long Note
 7. Tim Hecker – Black Phase
 8. Kara-lis Coverdale – SAP_H
 9. Ssaliva – Protection 4
-10. Michel Speers – awr ;;ned
+10. Michael Speers – awr ;;ned
 11. Sentinel – Stuck
 12. Waterhouse – 0000000
 13. Cut Hands – Eat Them Like
@@ -1520,11 +1528,11 @@ Tracklist
 26. v1984 – Stoned Paris Drumz Hybrid (edit)
 27. Misjah & Tim – Access
 28. Cosmic Gate – Fire Wire
-29. Juliana Barwick – Same
+29. Julianna Barwick – Same
 30. Clara Mondshine – Lo and Li
 31. Perception – Mirage
 32. Matthew Dryhurst – Prism Mod
-33. Lakker – Maesiantkering Gating
+33. Lakker – Maeslantkering Gating
 34. No Man’s Land – Low Frequencies
 35. G-Shock – Demons (Promo remix)
 36. E-Rick & Tactic – We Won’t Stop Rocking
@@ -1611,7 +1619,9 @@ Mix, 2020
 
 Bleep, around the release of Hydrangea (Subtext, November 2020).
 
-An hour made as a companion to our record Hydrangea, moving from twentieth-century classical music through experimental song into beat-driven material.
+Perfect Potting
+
+An hour made as a companion to our record Hydrangea, by way of Samuel Barber’s Adagio for Strings, Kathy Acker, Caroline Polachek and Goldie.
 
 Tracklist
 
@@ -1624,8 +1634,8 @@ Tracklist
 7. Bunny Rogers – Performance at Molasses Books
 8. Elysia Crampton – Grove (feat. Embaci)
 9. Wojciech Bąkowski – Sprawy
-10. Fatima al Qadiri – Boys in the Mirror
-11. Khatia Buniatishvili – Pictures at an Exhibition: VI. Samuel Goldenberg un Schmuyle
+10. Fatima Al Qadiri – Boys in the Mirror
+11. Khatia Buniatishvili – Pictures at an Exhibition: VI. Samuel Goldenberg und Schmuyle
 12. Mhysa – Ropeburn
 13. Corin – Rivalry
 14. Alla Francesca & Brigitte Lesne – Solage : Fumeux Fume
@@ -1634,12 +1644,12 @@ Tracklist
 17. Lee Hazlewood & Nancy Sinatra – Some Velvet Morning
 18. Marie Davidson – The Tunnel
 19. Kate Bush – What If
-20. Rancapino Chico – Seguiriyas. A Manolo Carocol
+20. Rancapino Chico – Seguiriyas. A Manolo Caracol
 21. ROSALÍA – Pienso En Tu Mirá (Cap.3: Celos)
-22. Fatima al Qadiri – Body Double
+22. Fatima Al Qadiri – Body Double
 23. Angel Bat Dawid – The Oracle
 24. Vladimir Levi, Kim Brejtburg – Ne Uhodi, Darjaŝij
-25. Masahiro Sugaya – Uni No Sunatsubu
+25. Masahiro Sugaya – Umi No Sunatsubu
 26. Eartheater – Solid Liquid Gas
 27. Dynoro & Gigi D’Agostino – In My Mind
 28. Khatia Buniatishvili – Pictures at an Exhibition: II. Vecchio Castello
@@ -1652,7 +1662,7 @@ Tracklist
 35. Maurice Ravel – Daphnis et Chloé
 36. Goldie – Inner City Life
 37. Moma Ready – Faith & Release
-38. Edmund Finnis, Galya Bisengaliava – Brother IV
+38. Edmund Finnis, Galya Bisengalieva – Brother IV
 39. Leya – Mary
 
 Image: Hydrangea cover: Metahaven
@@ -1690,7 +1700,7 @@ MPE instrument, 2026
 
 Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE) to vary the pitch, pressure and timbre of each note independently.
 
-Two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.
+In one study two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.
 
 If I keep coming back to a note I can wear it out. Each time it’s a little softer, a little flatter. I can start the next piece with the note as I left it.
 
