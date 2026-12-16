@@ -29,17 +29,13 @@ In development, 2026–
 
 Performance at Café OTO, London, 19 February 2027, during the Inkling Rooms festival.
 
+You are not interested in the algorithm, but the algorithm is interested in you.
+
 An air gap is a way of keeping something safe by letting nothing reach it. It holds only as long as nobody crosses it, and somebody always has to.
 
 airgap is a sonic situation made of four low bodies of sound and the space around them. The bodies sound by themselves, and they can also be touched. Whatever crosses the gap to touch them, a hand or another sound, isn’t heard itself. It only changes how the bodies ring.
 
-Each body is a stack of sine waves, and together they make a chord. Inside the chord there is a slow pulse. It comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink, and now and then two of them come into tune for a moment. The space keeps the earlier tuning for a while, so a body that has moved is still heard where it was.
-
-I’m making airgap with an instrument of the same name, which I’ve been building. A piece is a set of settings for how the bodies are tuned and how they move, and the same settings give the same piece.
-
-Lately I’ve been working to understand prediction. The instrument remembers what I’ve liked and thinks it knows me, or at least my “taste”, whatever that is. The better it gets at guessing, the narrower things become, like an echo chamber. It makes a piece for me and waits until I’ve listened to tell me what it thought I’d like. I recompose it by hand.
-
-You are not interested in the algorithm, but the algorithm is interested in you.
+Each body is a stack of sine waves, and together they make a chord. Inside the chord there is a slow pulse. It comes from the gap between two waves that sit a fraction apart. Some of the bodies slowly sink, and now and then two of them come into tune. I am making this to understand prediction. The instrument learns what I’ve liked, learns my “taste”. The better it gets at guessing, the more echo-chamber like things become. It makes prototypes for me and I recompose them by hand.
 
 Image: Spectrogram of a study for airgap, 2026
 
@@ -619,6 +615,80 @@ Image: Installation views, Berlinische Galerie. Photos: Roman März
 
 Page: https://gediminaszygus.com/collab/edge/
 
+### Clouded in Veins
+With Mariechen Danz, Alicja Kwade and Kerstin Brätsch
+Performance, 2017
+
+57th Venice Biennale; later versions at Haus der Kunst, Munich, and Centre Pompidou, Paris.
+
+“The many textile layers of the costumes serve as a performance script on which the performers elaborate. Each layer features Brätsch’s “unstable talismanic rendering”, experimental paper-marblings, whose abstract patterns and shapes recall biological or geological processes such as cell-structures and rock formations. […]
+
+Danz’ costume in combination with Kwade’s stone globes, which evoke imageries of planetary surfaces, comprises an alternative mapping of forces and structures either too big or too small to see with the bare eye […]. The performance explored these embodiments of exterior and interior forces and formations with song and spoken language.”
+
+From the press release.
+
+Credits
+- Direction, performance: Mariechen Danz
+- Sound and performance co-development: Gediminas Žygus
+- Installation: Alicja Kwade
+- Costume: Kerstin Brätsch, Mariechen Danz
+- Performers: Ronel Doual, Benjamin Kühni
+
+Image: Venice, 2017
+
+Page: https://gediminaszygus.com/collab/clouded/
+
+Related work:
+- [The record, Clouded in Veins →](https://gediminaszygus.com/records/cloudedrec/)
+
+### Womb Tomb
+With Mariechen Danz
+Installation, performance, 2016–18
+
+Centre Pompidou, Paris; 57th Venice Biennale, Viva Arte Viva, 2017; Blind Faith, Haus der Kunst, Munich, 2018.
+
+Mariechen Danz calls it “a reclining figure whose thermochromic skin changes colour with touch and changes of room temperature”. Where it warms, patterns under the skin come into view. In Venice it lay in Ore Oral Orientation, her installation in the main exhibition, a map unfolding in space around the video Knot in Arrow: Ore Oral Orientation. I made the soundtrack and extra sound design for the installation.
+
+Credits
+- Installation: Mariechen Danz
+- Soundtrack: Gediminas Žygus
+- Additional sound design for the installation: Gediminas Žygus
+
+Image: Stills from the video Knot in Arrow: Ore Oral Orientation, 2017. Images via Ammodo
+
+Image: Womb Tomb in Ore Oral Orientation, 57th Venice Biennale, 2017. Image via Ammodo
+
+Page: https://gediminaszygus.com/collab/womb/
+
+### Fascia / On Selfhood
+With Marija Bozinovska Jones
+Performance, 2018–20
+
+Sonic Acts, Amsterdam; MUTEK, Montreal and Buenos Aires; Transmediale, Haus der Kulturen der Welt, Berlin; Rewire, The Hague; Somerset House, London.
+
+“The voice interface investigates degrees of sensoriality by mimicking Jones’ voice as it articulates fragments of factual, statistical, and algorithmic content.”
+
+Marija Bozinovska Jones on Fascia, Transmediale.
+
+The title comes from a word shared by anatomy and architecture. Fascia is about how feelings are measured, turned into data and put to use.
+
+A 30-minute performance with video and lasers. Mimi Chu wrote about On Selfhood in frieze, issue 206, 2019.
+
+Credits
+- Concept, video: Marija Bozinovska Jones
+- Sound and performance co-development: Gediminas Žygus
+- Lasers: Jason Haebich
+- Costume: Marine Serre
+
+Image: (INTER-), Somerset House, London, 2019. Photo: Anne Tetzlaff
+
+Image: Transmediale, Berlin, 2019. Photos: Laura Fiorio
+
+- [frieze ↗](https://www.frieze.com/article/new-wave-anti-authority-performing-artists)
+- [Excerpt on YouTube ↗](https://youtu.be/GrTLlthun2U)
+
+Page: https://gediminaszygus.com/collab/fascia/
+
 ### Here, a nut falls twice
 By Yen Chun Lin
 Sound installation, performance and overnight event, 2022–25
@@ -650,61 +720,6 @@ Image: ICA, London, 2022. Courtesy of Yen Chun Lin
 
 Page: https://gediminaszygus.com/collab/nut/
 
-### Clouded in Veins
-With Mariechen Danz, Alicja Kwade and Kerstin Brätsch
-Performance, 2017
-
-57th Venice Biennale; later versions at Haus der Kunst, Munich, and Centre Pompidou, Paris.
-
-“The many textile layers of the costumes serve as a performance script on which the performers elaborate. Each layer features Brätsch’s “unstable talismanic rendering”, experimental paper-marblings, whose abstract patterns and shapes recall biological or geological processes such as cell-structures and rock formations. […]
-
-Danz’ costume in combination with Kwade’s stone globes, which evoke imageries of planetary surfaces, comprises an alternative mapping of forces and structures either too big or too small to see with the bare eye […]. The performance explored these embodiments of exterior and interior forces and formations with song and spoken language.”
-
-From the press release.
-
-Credits
-- Direction, performance: Mariechen Danz
-- Sound and performance co-development: Gediminas Žygus
-- Installation: Alicja Kwade
-- Costume: Kerstin Brätsch, Mariechen Danz
-- Performers: Ronel Doual, Benjamin Kühni
-
-Image: Venice, 2017
-
-Page: https://gediminaszygus.com/collab/clouded/
-
-Related work:
-- [The record, Clouded in Veins →](https://gediminaszygus.com/records/cloudedrec/)
-
-### Fascia / On Selfhood
-With Marija Bozinovska Jones
-Performance, 2018–20
-
-Sonic Acts, Amsterdam; MUTEK, Montreal and Buenos Aires; Transmediale, Haus der Kulturen der Welt, Berlin; Rewire, The Hague; Somerset House, London.
-
-“The voice interface investigates degrees of sensoriality by mimicking Jones’ voice as it articulates fragments of factual, statistical, and algorithmic content.”
-
-Marija Bozinovska Jones on Fascia, Transmediale.
-
-The title comes from a word shared by anatomy and architecture. Fascia is about how feelings are measured, turned into data and put to use.
-
-A 30-minute performance with video and lasers. Mimi Chu wrote about On Selfhood in frieze, issue 206, 2019.
-
-Credits
-- Concept, video: Marija Bozinovska Jones
-- Sound and performance co-development: Gediminas Žygus
-- Lasers: Jason Haebich
-- Costume: Marine Serre
-
-Image: (INTER-), Somerset House, London, 2019. Photo: Anne Tetzlaff
-
-Image: Transmediale, Berlin, 2019. Photos: Laura Fiorio
-
-- [frieze ↗](https://www.frieze.com/article/new-wave-anti-authority-performing-artists)
-- [Excerpt on YouTube ↗](https://youtu.be/GrTLlthun2U)
-
-Page: https://gediminaszygus.com/collab/fascia/
-
 ### Knot in Arrow: Ideographic Insulation
 With Mariechen Danz
 Performance, 2018
@@ -722,7 +737,7 @@ Related work:
 With Marcel Weber (MFO) and Guillaume Marie
 Performative installation, 2019
 
-Premiered at Berlin Atonal, August 2019.
+Produced by and premiered at Berlin Atonal, and shown every day of the festival, 28 August to 1 September 2019.
 
 Dance, spatial sound and holographic imagery, 30 minutes.
 
@@ -740,25 +755,6 @@ Credits
 Photos: Isabel O’Toole, Frankie Casillo, Helge Mundt
 
 Page: https://gediminaszygus.com/collab/ns/
-
-### Womb Tomb
-With Mariechen Danz
-Installation, performance, 2016–18
-
-Centre Pompidou, Paris; 57th Venice Biennale, Viva Arte Viva, 2017; Blind Faith, Haus der Kunst, Munich, 2018.
-
-Mariechen Danz calls it “a reclining figure whose thermochromic skin changes colour with touch and changes of room temperature”. Where it warms, patterns under the skin come into view. In Venice it lay in Ore Oral Orientation, her installation in the main exhibition, a map unfolding in space around the video Knot in Arrow: Ore Oral Orientation. I made the soundtrack and extra sound design for the installation.
-
-Credits
-- Installation: Mariechen Danz
-- Soundtrack: Gediminas Žygus
-- Additional sound design for the installation: Gediminas Žygus
-
-Image: Womb Tomb in Ore Oral Orientation, 57th Venice Biennale, 2017. Image via Ammodo
-
-Image: Stills from the video Knot in Arrow: Ore Oral Orientation, 2017. Images via Ammodo
-
-Page: https://gediminaszygus.com/collab/womb/
 
 ## Commissions and soundtracks
 
@@ -795,6 +791,22 @@ Image: Still: Metahaven
 
 Page: https://gediminaszygus.com/comm/chaos/
 
+### Le Château des Dames
+For CHANEL
+Fashion show, 2020
+
+Château de Chenonceau, Loire Valley, December 2020. 2020/21 Métiers d’art show.
+
+Virginie Viard’s collection was presented as a film during the pandemic, at the Château de Chenonceau, a castle built and lived in by women, Diane de Poitiers and Catherine de’ Medici among them. Kristen Stewart was the one guest.
+
+Credits
+- Collection: Virginie Viard for CHANEL
+- Soundtrack: Gediminas Žygus
+
+Photo: Juergen Teller, courtesy of CHANEL
+
+Page: https://gediminaszygus.com/comm/chanel/
+
 ### The Joystick and The Reins
 By Eve Stainton
 Performance, 2026
@@ -824,21 +836,25 @@ Image: Eve Stainton, Bold Tendencies, London. Photo: Anne Tetzlaff
 
 Page: https://gediminaszygus.com/comm/joystick/
 
-### Le Château des Dames
-For CHANEL
-Fashion show, 2020
+### Dances for the Future
+By Robert Binet
+Ballet, 2025
 
-Château de Chenonceau, Loire Valley, December 2020. 2020/21 Métiers d’art show.
+Wiener Staatsoper, Vienna, 2025; Royal Opera House, London, 2026.
 
-Virginie Viard’s collection was presented as a film during the pandemic, at the Château de Chenonceau, a castle built and lived in by women, Diane de Poitiers and Catherine de’ Medici among them. Kristen Stewart was the one guest.
+Strauss 2225: Dances for the Future is a ballet by Robert Binet for the 200th anniversary of Johann Strauss II, made with the young dancers of the Vienna State Opera’s Junior Company. Writers and thinkers imagined the world of 2225, and the dancers appear as themselves in the futures they described.
 
 Credits
-- Collection: Virginie Viard for CHANEL
-- Soundtrack: Gediminas Žygus
+- Choreography: Robert Binet
+- Co-composer: Gediminas Žygus
+- Dancers: Junior Company, Vienna State Opera
+- Co-production: Johann Strauss 2025 Wien
 
-Photo: Juergen Teller, courtesy of CHANEL
+Photos: Marian Furnica
 
-Page: https://gediminaszygus.com/comm/chanel/
+- [Wiener Staatsoper ↗](https://www.wiener-staatsoper.at/en/magazin/detail/dances-for-the-future/)
+
+Page: https://gediminaszygus.com/comm/dances/
 
 ### Not your Phone
 Dir. Kani Marouf
@@ -859,26 +875,6 @@ Credits
 Image: Film still, courtesy Kani Marouf
 
 Page: https://gediminaszygus.com/comm/phone/
-
-### Dances for the Future
-By Robert Binet
-Ballet, 2025
-
-Wiener Staatsoper, Vienna, 2025; Royal Opera House, London, 2026.
-
-Strauss 2225: Dances for the Future is a ballet by Robert Binet for the 200th anniversary of Johann Strauss II, made with the young dancers of the Vienna State Opera’s Junior Company. Writers and thinkers imagined the world of 2225, and the dancers appear as themselves in the futures they described.
-
-Credits
-- Choreography: Robert Binet
-- Co-composer: Gediminas Žygus
-- Dancers: Junior Company, Vienna State Opera
-- Co-production: Johann Strauss 2025 Wien
-
-Photos: Marian Furnica
-
-- [Wiener Staatsoper ↗](https://www.wiener-staatsoper.at/en/magazin/detail/dances-for-the-future/)
-
-Page: https://gediminaszygus.com/comm/dances/
 
 ### Coders
 Dir. Anastasia Sosunova
@@ -1469,6 +1465,10 @@ Mix, 2017
 
 8 May 2017.
 
+“It’s an unpredictable, yet expertly pieced together tapestry of deconstruction […]”
+
+John Twells, FACT, 8 May 2017.
+
 Tracklist
 
 1. JGB – Indirect Flights 2
@@ -1673,13 +1673,11 @@ Consequence is a rule-based sequencer that uses MIDI Polyphonic Expression (MPE)
 
 Consequence makes no sound of its own. It decides which notes to play and how each one changes while it lasts, and sends that to a synthesiser.
 
-What it has already played bends what it can play next, so every piece is played into the consequences of its own past. It keeps track of what it has already played. Notes it used recently become less likely, so the choices narrow as a piece goes on, and a note that keeps coming back wears out, a little softer and flatter each time. With the same settings it plays the same piece, note for note.
+What it has already played bends what it can play next, so every piece is played into the consequences of its own past. It keeps track of what it has already played. Notes it used recently become less likely, so the choices narrow as a piece goes on, and a note that keeps coming back wears out, a little softer and flatter each time.
 
-It can play in equal temperament, in just intonation, in the stacked fifths of Pythagorean tuning, or in any tuning I load from a file. During a piece it can move from one of these to another while the notes are still sounding, and they bend along with it. As the tuning moves, the harmony slowly loses its memory of where it was, and it is most itself halfway between two systems. Each note can travel to the new tuning at its own speed, so on the way the chords pass through tunings that belong to no system and only exist while they move.
+It can play in equal temperament, in just intonation, in the stacked fifths of Pythagorean tuning, or in any tuning I load from a file. During a piece it can move from one of these to another while the notes are still sounding, and they bend along with it. As the tuning moves, the harmony slowly loses its memory of where it was, and it is most itself halfway between two systems.
 
 Every tuning tradition keeps a relation to a place, an instrument and a body, which the twelve-note grid flattens. When a chord moves from one tuning to another while it sounds, you can hear what changes.
-
-In one study two notes are held to the end. Each has a double that slides very slowly out of tune and back. They take different amounts of time to get there.
 
 Credits
 - Instrument and music: Gediminas Žygus
@@ -1702,11 +1700,9 @@ Spatial sound instrument, 2026
 
 Doppler Field is a spatial sampler that shifts pitch by varying the delay between each moving sound source and the listener in real time, for headphones, stereo or a ring of up to sixteen speakers.
 
-Each sound is a point moving around a listener. As it comes closer its pitch rises, and as it moves away its pitch falls, as with a passing siren. I can move the sounds by hand, draw their paths, or let them circle, flock or slowly fall into step with one another, as pendulum clocks hung on one wall end up swinging together.
+Each sound is a point moving around a listener. As it comes closer its pitch rises, and as it moves away its pitch falls. I can move the sounds by hand, draw their paths, or let them circle, flock or slowly fall into step with one another, as pendulum clocks hung on one wall end up swinging together.
 
-With the same sound in six places at different speeds, one copy can be coming towards you while another is already moving away, so you hear it at two pitches at once.
-
-Left alone, it changes by itself. A slow garden of coupled cycles breathes the whole instrument, so it can tend itself for hours and never repeat. It has its own weather. Wind pushes the sounds, so those upwind go dull and faint and those downwind carry bright, and on a still night distant sounds come closer. A tide made of five slow cycles gathers the sounds and brightens them at high water and scatters them at low water. The cycles never line up the same way twice.
+Left alone, it changes by itself. A garden of coupled cycles breathes the instrument, so it can tend itself for hours and never repeat. It has its own weather. The cycles never line up the same way twice.
 
 Credits
 - Instrument: Gediminas Žygus
