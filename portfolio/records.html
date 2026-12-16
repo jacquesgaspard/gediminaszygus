@@ -210,7 +210,7 @@ aside{container-type:inline-size}
 #sideHead button[aria-pressed=false]{display:none}
 #backBar[hidden]{display:none}
 @media(max-width:780px){#sections button{min-height:40px}#aboutTab{display:none}}
-</style>
+.cv{display:block}.cv+.cv{margin-top:4px}</style>
 </head>
 <body>
 <div class="sheet" hidden>
@@ -265,7 +265,7 @@ aside{container-type:inline-size}
     <div class="info" id="bio" hidden>
       <p id="bioText"></p>
       <div id="identity"></div>
-      <figure><img id="portrait" width="600" height="600" alt="Gediminas Žygus, portrait"><figcaption>Mykolas Valantinas</figcaption></figure>
+      <figure><img id="portrait" width="600" height="600" alt="Gediminas Žygus, portrait"><figcaption>Photo: Mykolas Valantinas</figcaption></figure>
       <button class="phone label" id="return">Back to work</button>
     </div>
   </aside>
@@ -305,7 +305,7 @@ const href=([text,path])=>{
 const namedRow=(name,value)=>{
   const row=el('div','row');
   const cell=el('dd');
-  if(Array.isArray(value))cell.append(...value.map(href));
+  if(Array.isArray(value))cell.append(...value.map(v=>typeof v==='string'?el('span','cv',v):href(v)));
   else cell.textContent=value;
   row.append(el('dt','',name),cell);
   return row;
@@ -352,7 +352,7 @@ q('.note').textContent=group.note||'';
 q('.note').hidden=!group.note;
 q('#bioText').textContent=about;
 const identity=el('dl');
-identity.append(namedRow('Formerly','J.G. Biberkopf'),namedRow('Contact',contact),namedRow('Research',[['Are.na','https://www.are.na/pancake-recipe/ongoing-wyrwmj-90ku']]),namedRow('Education','2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterdam'));
+identity.append(namedRow('Formerly','J.G. Biberkopf'),namedRow('Contact',contact),namedRow('Research',[['Are.na','https://www.are.na/pancake-recipe/ongoing-wyrwmj-90ku']]),namedRow('Teaching',["2025, Workshop “Vibe Coding Temporality”, EINADA, Barcelona", "2025, Guest lecture, Media Department, Vilnius Academy of Arts", "2023, Workshop “Quantum Listening”, ARIA, Ljubljana", "2023, Workshop “Listening to the Non-Human”, Summer Academy Rosow, Germany", "2023, Workshop “Quantum Listening (Ideologies of AI)”, 0xSalon at Trust, Berlin", "2021, Guest lecture with Holly Childs, Design Department, Sandberg Instituut, Amsterdam", "2019, Guest lecture, Photography Studio, UMPRUM, Prague"]),namedRow('Evaluation',["2025–26, Expert Evaluator (2025) and Lead Expert (2026), Lithuanian Council for Culture"]),namedRow('Education',["2017–19, Film, Design and Politics MA, Sandberg Instituut, Amsterdam", "2016, Alternative Education Programme, Rupert, Vilnius"]));
 q('#identity').append(identity);
 q('#portrait').loading='lazy';q('#portrait').src=portrait;
 if(preview){
