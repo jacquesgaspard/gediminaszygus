@@ -620,7 +620,7 @@ function sendFilm(action,t){
 function placeFilm(action='place'){
   if(!screening)return;
   const {left,top,width,height}=q('.frame').getBoundingClientRect();
-  send({kind:'teaser',action,id:owner,box:{left,top,width,height,vw:innerWidth}});
+  send({kind:'teaser',action,id:owner,box:{left,top,width,height}});
 }
 function filmProgress({paused=true,ended=false,t=0,error=false,cc=false}={}){
   if(!screening)return;
