@@ -929,6 +929,7 @@ const airgap=(()=>{
   return {enter,stop,openInstrument};
 })();
 
+let announced=false;
 function show({id,bio:showAbout,home,instrument}){
   const i=items.find(v=>v.id===id)||items[0];
   setMenu(false);
@@ -955,6 +956,12 @@ function show({id,bio:showAbout,home,instrument}){
   window.scrollTo(0,0);
   fit();
   document.fonts.ready.then(fit);
+  if(!announced){
+    announced=true;
+    const im=q(bio?'#portrait':'.photos img:not([hidden])');
+    const drawn=im&&!im.closest('[hidden]')&&im.decode?im.decode().catch(()=>{}):Promise.resolve();
+    Promise.race([drawn,new Promise(r=>setTimeout(r,1200))]).then(()=>requestAnimationFrame(()=>send({kind:'shown'})));
+  }
 }
 q('#counter').onclick=()=>photo(1);
 q('#advance').onclick=()=>screening?sendFilm('toggle'):photo(1);
