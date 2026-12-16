@@ -205,18 +205,11 @@ aside{container-type:inline-size}
 #copy[data-work="phone"] .source+p,#copy[data-work="fascia"] .source+p{margin-top:20px}
 
 
-/* About sits in the left column under the sections; the portrait takes the rest of the sheet. */
-#aboutBtn{display:none}
-@media(min-width:781px){
-  #aboutPhone{display:block}
-  #aboutPhone[aria-pressed=true]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
-  .sheet.biography{grid-template-rows:auto 1fr}
-  .biography nav{grid-area:1/1}
-  .biography aside{grid-area:2/1}
-  .biography #portraitPanel{grid-area:1/2/span 2/span 2}
-  .biography #sideHead,.biography #works,.biography .note{display:none}
-}
-@media(max-width:780px){#sections button{min-height:40px}}
+/* About is the last entry of the sections list. The bar over the right column is its title only. */
+#sideHead button{pointer-events:none;cursor:default}
+#sideHead button[aria-pressed=false]{display:none}
+#backBar[hidden]{display:none}
+@media(max-width:780px){#sections button{min-height:40px}#aboutTab{display:none}}
 </style>
 </head>
 <body>
@@ -333,6 +326,9 @@ for(const g of groups){
   b.dataset.group=g.id;
   sections.append(b);
 }
+const aboutTab=button('About',()=>{if(!bio)nav(current.id,true)});
+aboutTab.id='aboutTab';
+sections.append(aboutTab);
 for(const i of items){
   const b=button('',()=>nav(i.id));
   b.dataset.work=i.id;b.append(el('span','',i.indexTitle||i.title));
@@ -363,7 +359,9 @@ if(preview){
   const panel=el('div'),bar=el('div','bar label');
   panel.id='portraitPanel';
   panel.hidden=true;
-  bar.append('\u00a0');
+  const back=button('Back to work',()=>nav(current.id));
+  back.id='backBar';
+  bar.append(back,'\u00a0');
   panel.append(bar,q('#portrait').closest('figure'));
   q('main').after(panel);
 }
@@ -474,6 +472,10 @@ function displayBio(){
   q('#details').hidden=show;
   q('#detailBtn').setAttribute('aria-pressed',String(!show));
   q('#aboutBtn').setAttribute('aria-pressed',String(show));
+  q('#detailBtn').tabIndex=q('#aboutBtn').tabIndex=-1;
+  setCurrent(aboutTab,show);
+  q('#backBar').hidden=pageHome;
+  for(const b of q('#works').children)setCurrent(b,!(show&&pageHome)&&b.dataset.work===current.id);
   q('#aboutPhone').setAttribute('aria-pressed',String(show));
   q('#aboutPhone').textContent=show&&!pageHome&&phone.matches?'Back':'About';
   q('#return').textContent=pageHome?'Works':'Back to work';
