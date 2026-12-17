@@ -305,7 +305,7 @@ Related work:
 - [ULYSSES at Rupert](https://gediminaszygus.com/res/ulysses/)
 - [La Becque](https://gediminaszygus.com/res/labecque/)
 
-## Records
+## Releases
 
 ### The Seed, The Sinkhole, The Flower and The Flare
 As J.G. Biberkopf
